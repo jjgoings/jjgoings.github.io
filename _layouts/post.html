@@ -1,23 +1,23 @@
 ---
-layout: default
+layout: base
 ---
-
-<div class="post">
-  <h1 class="post-title">{{ page.title }}</h1>
-  {{ content }}
+{%- assign year = page.date | date: "%Y" | plus: 0 -%}{%- assign now = site.time | date: "%Y" | plus: 0 -%}{%- assign age = now | minus: year -%}
+{%- assign pdf = page.pdf | default: site.data.pdfs[page.url] -%}
+<main id="main" class="win doc post">
+<header class="bar"><img src="{{ '/assets/img/i/archive-16.png' | relative_url }}" alt="" width="16" height="16"><p class="h1">From the archive, {{ year }}</p><a class="cap x" href="{{ '/archive/' | relative_url }}" aria-label="Close this and go to the archive" title="Close">&#xE003;</a></header>
+<article class="body" data-doc data-title="{{ page.title | strip_html | escape }}">
+{%- assign words = page.title | split: " " %}
+<h1>{% for word in words %}{% if word contains "-" %}<span class="whole">{{ word }}</span>{% else %}{{ word }}{% endif %}{{ " " }}{% endfor %}</h1>
+<p class="intro"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>{% if pdf %}{% unless content contains "PDF version" %} <a href="{{ pdf | relative_url }}">Read it as a PDF</a>{% endunless %}{% endif %}</p>
+<div class="prose">
+{% if age > 4 %}<p class="aged">From the <a href="{{ '/archive/' | relative_url }}">archive</a>. I wrote this in {{ year }}, so some of the links and code may have aged.</p>{% endif %}
+{{ content | replace: '<pre', '<pre tabindex="0"' | replace: '<span class="k">def</span> <span class="nf">', '<span class="k">def</span> <span class="def">' }}
 </div>
-
-<div class="related">
-  <h2>Related Posts</h2>
-  <ul class="related-posts">
-    {% for post in site.related_posts limit:3 %}
-      <li>
-        <h3>
-          <a href="{{ site.baseurl }}{{ post.url }}">
-            {{ post.title }}
-          </a>
-        </h3>
-      </li>
-    {% endfor %}
-  </ul>
-</div>
+<nav class="along" aria-label="Before and after this post">
+  {% if page.previous %}<p>Before this<br><a href="{{ page.previous.url | relative_url }}" rel="prev">{{ page.previous.title }}</a></p>{% endif %}
+  {% if page.next %}<p>After this<br><a href="{{ page.next.url | relative_url }}" rel="next">{{ page.next.title }}</a></p>{% endif %}
+</nav>
+</article>
+<p class="status"><span>Document: Done</span></p>
+</main>
+{% if content contains "\(" or content contains "\[" %}<script type="module" src="{{ '/assets/js/equations.js' | relative_url }}"></script>{% endif %}

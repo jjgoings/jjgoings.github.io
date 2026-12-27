@@ -96,5 +96,5 @@ It's just so simple, and I'm really glad that I found this module for my python 
 
 And as a bonus for reading this far, here is a picture of a laughing panda.
 
-[![Oh internet, you so FUNNY]({{ site.baseurl }}/assets/laughing_panda.jpg?w=300)](http://joshuagoings.files.wordpress.com/2013/09/laughing_panda.jpg)
+[![Oh internet, you so FUNNY]({{ site.baseurl }}/assets/laughing_panda.jpg?w=300){: width="300" height="225"}](http://joshuagoings.files.wordpress.com/2013/09/laughing_panda.jpg)
 

@@ -1,0 +1,27 @@
+{%- assign pubs = site.data.publications -%}{%- assign total = pubs | size -%}
+<div class="wrap pubs">
+  <div class="filter" role="search">
+    <label class="needs-script" for="q">Search</label>
+    <input class="needs-script" id="q" type="search" placeholder="Title, author, or journal" autocomplete="off">
+    <div class="needs-script" role="group" aria-label="Topic">
+      <button type="button" data-topic="" aria-pressed="true">All</button>
+      <button type="button" data-topic="quantum" aria-pressed="false">Quantum computing</button>
+      <button type="button" data-topic="ml" aria-pressed="false">Machine learning</button>
+      <button type="button" data-topic="electrons" aria-pressed="false">Electrons in motion</button>
+      <button type="button" data-topic="protons" aria-pressed="false">Proteins and protons</button>
+      <button type="button" data-topic="materials" aria-pressed="false">Materials and spectroscopy</button>
+    </div>
+    <p class="count" aria-live="polite" data-total="{{ total }}">{{ total }} papers and preprints</p>
+  </div>
+  {%- assign year = "" -%}
+  {%- for p in pubs -%}
+    {%- assign y = p.date | date: "%Y" -%}
+    {%- if y != year -%}{%- unless forloop.first -%}</ol></section>{%- endunless -%}
+      {%- assign year = y %}
+  <section class="year"><h2>{{ y }}</h2><ol reversed>
+    {%- endif -%}
+    {%- assign n = total | minus: forloop.index0 -%}
+    {% include pub.html p=p n=n %}
+  {%- endfor -%}
+  </ol></section>
+</div>

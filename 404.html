@@ -1,10 +1,7 @@
 ---
-layout: default
-title: "404: Page not found"
-permalink: 404.html
+layout: page
+title: That page isn’t here
+permalink: /404.html
+sitemap: false
 ---
-
-<div class="page">
-  <h1 class="page-title">404: Page not found</h1>
-  <p class="lead">Sorry, we've misplaced that URL or it's pointing to something that doesn't exist. <a href="{{ site.baseurl }}/">Head back home</a> to try finding it again.</p>
-</div>
+<div class="wrap lost"><img src="{{ '/assets/img/i/warn.png' | relative_url }}" alt="" width="32" height="32"><p>The address may have a typo, or the page may have moved. Try the <a href="{{ '/publications/' | relative_url }}">papers</a>, the <a href="{{ '/archive/' | relative_url }}">archive</a>, or the <a href="{{ '/' | relative_url }}">front page</a>.</p></div>

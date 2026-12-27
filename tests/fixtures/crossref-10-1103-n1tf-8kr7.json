@@ -1,0 +1,195 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message": {
+  "DOI": "10.1103/n1tf-8kr7",
+  "type": "journal-article",
+  "title": [
+   "Quantum-classical auxiliary field quantum Monte Carlo with matchgate shadows on trapped ion quantum computers"
+  ],
+  "container-title": [
+   "Physical Review Research"
+  ],
+  "short-container-title": [
+   "Phys. Rev. Research"
+  ],
+  "volume": "8",
+  "issue": "3",
+  "article-number": "033061",
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     7,
+     15
+    ]
+   ]
+  },
+  "author": [
+   {
+    "given": "Luning",
+    "family": "Zhao"
+   },
+   {
+    "given": "Joshua J",
+    "family": "Goings"
+   },
+   {
+    "given": "Willie",
+    "family": "Aboumrad"
+   },
+   {
+    "given": "Andrew",
+    "family": "Arrasmith"
+   },
+   {
+    "given": "Lazaro",
+    "family": "Calderin"
+   },
+   {
+    "given": "Spencer",
+    "family": "Churchill"
+   },
+   {
+    "given": "Dor",
+    "family": "Gabay"
+   },
+   {
+    "given": "Thea",
+    "family": "Harvey-Brown"
+   },
+   {
+    "given": "Melanie",
+    "family": "Hiles"
+   },
+   {
+    "given": "Magda",
+    "family": "Kaja"
+   },
+   {
+    "given": "Matthew",
+    "family": "Keesan"
+   },
+   {
+    "given": "Karolina",
+    "family": "Kulesz"
+   },
+   {
+    "given": "Andrii",
+    "family": "Maksymov"
+   },
+   {
+    "given": "Mei",
+    "family": "Maruo"
+   },
+   {
+    "given": "Mauricio",
+    "family": "Muñoz"
+   },
+   {
+    "given": "Bas",
+    "family": "Nijholt"
+   },
+   {
+    "given": "Rebekah",
+    "family": "Schiller"
+   },
+   {
+    "given": "Yvette",
+    "family": "de Sereville"
+   },
+   {
+    "given": "Amy",
+    "family": "Smidutz"
+   },
+   {
+    "given": "Felix",
+    "family": "Tripier"
+   },
+   {
+    "given": "Grace",
+    "family": "Yao"
+   },
+   {
+    "given": "Trishal",
+    "family": "Zaveri"
+   },
+   {
+    "given": "Coleman",
+    "family": "Collins"
+   },
+   {
+    "given": "Martin",
+    "family": "Roetteler"
+   },
+   {
+    "given": "Evgeny",
+    "family": "Epifanovsky"
+   },
+   {
+    "given": "Arseny",
+    "family": "Kovyrshin"
+   },
+   {
+    "given": "Lars",
+    "family": "Tornberg"
+   },
+   {
+    "given": "Anders",
+    "family": "Broo"
+   },
+   {
+    "given": "Jeff R",
+    "family": "Hammond"
+   },
+   {
+    "given": "Zohim",
+    "family": "Chandani"
+   },
+   {
+    "given": "Pradnya",
+    "family": "Khalate"
+   },
+   {
+    "given": "Elica",
+    "family": "Kyoseva"
+   },
+   {
+    "given": "Yi-Ting",
+    "family": "Chen"
+   },
+   {
+    "given": "Eric M",
+    "family": "Kessler"
+   },
+   {
+    "given": "Cedric Yen-Yu",
+    "family": "Lin"
+   },
+   {
+    "given": "Gandhi",
+    "family": "Ramu"
+   },
+   {
+    "given": "Ryan",
+    "family": "Shaffer"
+   },
+   {
+    "given": "Michael",
+    "family": "Brett"
+   },
+   {
+    "given": "Benchen",
+    "family": "Huang"
+   },
+   {
+    "given": "Maxime R",
+    "family": "Hugues"
+   },
+   {
+    "given": "Tyler Y",
+    "family": "Takeshita"
+   }
+  ]
+ }
+}

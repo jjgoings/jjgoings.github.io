@@ -1,0 +1,3343 @@
+{
+ "meta": {
+  "count": 52,
+  "page": 1,
+  "per_page": 100
+ },
+ "results": [
+  {
+   "doi": "https://doi.org/10.48550/arxiv.2612.29365",
+   "title": "Toward scalable quantum-classical auxiliary-field quantum Monte Carlo: The role of trial state quality",
+   "publication_date": "2026-12-17",
+   "type": "preprint",
+   "primary_location": {
+    "source": {
+     "display_name": "arXiv (Cornell University)"
+    }
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Yu-Ping Lin"
+     },
+     "raw_author_name": "Yu-Ping Lin"
+    },
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Evgeny Epifanovsky"
+     },
+     "raw_author_name": "Evgeny Epifanovsky"
+    },
+    {
+     "author": {
+      "display_name": "Martin Roetteler"
+     },
+     "raw_author_name": "Martin Roetteler"
+    },
+    {
+     "author": {
+      "display_name": "Luning Zhao"
+     },
+     "raw_author_name": "Luning Zhao"
+    },
+    {
+     "author": {
+      "display_name": "Arseny Kovyrshin"
+     },
+     "raw_author_name": "Arseny Kovyrshin"
+    },
+    {
+     "author": {
+      "display_name": "Lars Tornberg"
+     },
+     "raw_author_name": "Lars Tornberg"
+    },
+    {
+     "author": {
+      "display_name": "Anders Broo"
+     },
+     "raw_author_name": "Anders Broo"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.48550/arxiv.2611.08129",
+   "title": "Accelerating Quantum-Classical Auxiliary-Field Quantum Monte Carlo with Shadow-Trained Neural Quantum States",
+   "publication_date": "2026-11-05",
+   "type": "preprint",
+   "primary_location": {
+    "source": {
+     "display_name": "arXiv (Cornell University)"
+    }
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Justin Provazza"
+     },
+     "raw_author_name": "Justin Provazza"
+    },
+    {
+     "author": {
+      "display_name": "Oliver Knitter"
+     },
+     "raw_author_name": "Oliver Knitter"
+    },
+    {
+     "author": {
+      "display_name": "Joshua Goings"
+     },
+     "raw_author_name": "Joshua Goings"
+    },
+    {
+     "author": {
+      "display_name": "Evgeny Epifanovsky"
+     },
+     "raw_author_name": "Evgeny Epifanovsky"
+    },
+    {
+     "author": {
+      "display_name": "Chi Chen"
+     },
+     "raw_author_name": "Chi Chen"
+    },
+    {
+     "author": {
+      "display_name": "Martin Roetteler"
+     },
+     "raw_author_name": "Martin Roetteler"
+    },
+    {
+     "author": {
+      "display_name": "Luning Zhao"
+     },
+     "raw_author_name": "Luning Zhao"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.48550/arxiv.2610.03103",
+   "title": "Orbital-Rotation Shadow Tomography Reduces the Classical Cost of Quantum-Classical Auxiliary-Field Quantum Monte Carlo",
+   "publication_date": "2026-10-02",
+   "type": "preprint",
+   "primary_location": {
+    "source": {
+     "display_name": "arXiv (Cornell University)"
+    }
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Luning Zhao"
+     },
+     "raw_author_name": "Luning Zhao"
+    },
+    {
+     "author": {
+      "display_name": "Joshua Goings"
+     },
+     "raw_author_name": "Joshua Goings"
+    },
+    {
+     "author": {
+      "display_name": "Evgeny Epifanovsky"
+     },
+     "raw_author_name": "Evgeny Epifanovsky"
+    },
+    {
+     "author": {
+      "display_name": "Martin Roetteler"
+     },
+     "raw_author_name": "Martin Roetteler"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1103/n1tf-8kr7",
+   "title": "Quantum-classical auxiliary field quantum Monte Carlo with matchgate shadows on trapped ion quantum computers",
+   "publication_date": "2026-07-15",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "Physical Review Research"
+    }
+   },
+   "biblio": {
+    "volume": "8",
+    "issue": "3",
+    "first_page": "033061",
+    "last_page": "033061"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Luning Zhao"
+     },
+     "raw_author_name": "Luning Zhao"
+    },
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Willie Aboumrad"
+     },
+     "raw_author_name": "Willie Aboumrad"
+    },
+    {
+     "author": {
+      "display_name": "Andrew Arrasmith"
+     },
+     "raw_author_name": "Andrew Arrasmith"
+    },
+    {
+     "author": {
+      "display_name": "Lazaro Calderin"
+     },
+     "raw_author_name": "Lazaro Calderin"
+    },
+    {
+     "author": {
+      "display_name": "Spencer Churchill"
+     },
+     "raw_author_name": "Spencer Churchill"
+    },
+    {
+     "author": {
+      "display_name": "Dor Gabay"
+     },
+     "raw_author_name": "Dor Gabay"
+    },
+    {
+     "author": {
+      "display_name": "Thea Harvey-Brown"
+     },
+     "raw_author_name": "Thea Harvey-Brown"
+    },
+    {
+     "author": {
+      "display_name": "Melanie Hiles"
+     },
+     "raw_author_name": "Melanie Hiles"
+    },
+    {
+     "author": {
+      "display_name": "Magda Kaja"
+     },
+     "raw_author_name": "Magda Kaja"
+    },
+    {
+     "author": {
+      "display_name": "Matthew Keesan"
+     },
+     "raw_author_name": "Matthew Keesan"
+    },
+    {
+     "author": {
+      "display_name": "Karolina Kulesz"
+     },
+     "raw_author_name": "Karolina Kulesz"
+    },
+    {
+     "author": {
+      "display_name": "Andrii Maksymov"
+     },
+     "raw_author_name": "Andrii Maksymov"
+    },
+    {
+     "author": {
+      "display_name": "Mei Maruo"
+     },
+     "raw_author_name": "Mei Maruo"
+    },
+    {
+     "author": {
+      "display_name": "Mauricio Muñoz"
+     },
+     "raw_author_name": "Mauricio Muñoz"
+    },
+    {
+     "author": {
+      "display_name": "Bas Nijholt"
+     },
+     "raw_author_name": "Bas Nijholt"
+    },
+    {
+     "author": {
+      "display_name": "Rebekah Schiller"
+     },
+     "raw_author_name": "Rebekah Schiller"
+    },
+    {
+     "author": {
+      "display_name": "Yvette de Sereville"
+     },
+     "raw_author_name": "Yvette de Sereville"
+    },
+    {
+     "author": {
+      "display_name": "Amy Smidutz"
+     },
+     "raw_author_name": "Amy Smidutz"
+    },
+    {
+     "author": {
+      "display_name": "Felix Tripier"
+     },
+     "raw_author_name": "Felix Tripier"
+    },
+    {
+     "author": {
+      "display_name": "Grace Yao"
+     },
+     "raw_author_name": "Grace Yao"
+    },
+    {
+     "author": {
+      "display_name": "Trishal Zaveri"
+     },
+     "raw_author_name": "Trishal Zaveri"
+    },
+    {
+     "author": {
+      "display_name": "Coleman Collins"
+     },
+     "raw_author_name": "Coleman Collins"
+    },
+    {
+     "author": {
+      "display_name": "Martin Roetteler"
+     },
+     "raw_author_name": "Martin Roetteler"
+    },
+    {
+     "author": {
+      "display_name": "Evgeny Epifanovsky"
+     },
+     "raw_author_name": "Evgeny Epifanovsky"
+    },
+    {
+     "author": {
+      "display_name": "Arseny Kovyrshin"
+     },
+     "raw_author_name": "Arseny Kovyrshin"
+    },
+    {
+     "author": {
+      "display_name": "Lars Tornberg"
+     },
+     "raw_author_name": "Lars Tornberg"
+    },
+    {
+     "author": {
+      "display_name": "Anders Broo"
+     },
+     "raw_author_name": "Anders Broo"
+    },
+    {
+     "author": {
+      "display_name": "Jeff R Hammond"
+     },
+     "raw_author_name": "Jeff R Hammond"
+    },
+    {
+     "author": {
+      "display_name": "Zohim Chandani"
+     },
+     "raw_author_name": "Zohim Chandani"
+    },
+    {
+     "author": {
+      "display_name": "Pradnya Khalate"
+     },
+     "raw_author_name": "Pradnya Khalate"
+    },
+    {
+     "author": {
+      "display_name": "Elica Kyoseva"
+     },
+     "raw_author_name": "Elica Kyoseva"
+    },
+    {
+     "author": {
+      "display_name": "Yi-Ting Chen"
+     },
+     "raw_author_name": "Yi-Ting Chen"
+    },
+    {
+     "author": {
+      "display_name": "Eric M Kessler"
+     },
+     "raw_author_name": "Eric M Kessler"
+    },
+    {
+     "author": {
+      "display_name": "Cedric Yen-Yu Lin"
+     },
+     "raw_author_name": "Cedric Yen-Yu Lin"
+    },
+    {
+     "author": {
+      "display_name": "Gandhi Ramu"
+     },
+     "raw_author_name": "Gandhi Ramu"
+    },
+    {
+     "author": {
+      "display_name": "Ryan Shaffer"
+     },
+     "raw_author_name": "Ryan Shaffer"
+    },
+    {
+     "author": {
+      "display_name": "Michael Brett"
+     },
+     "raw_author_name": "Michael Brett"
+    },
+    {
+     "author": {
+      "display_name": "Benchen Huang"
+     },
+     "raw_author_name": "Benchen Huang"
+    },
+    {
+     "author": {
+      "display_name": "Maxime R Hugues"
+     },
+     "raw_author_name": "Maxime R Hugues"
+    },
+    {
+     "author": {
+      "display_name": "Tyler Y Takeshita"
+     },
+     "raw_author_name": "Tyler Y Takeshita"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.48550/arxiv.2604.11781",
+   "title": "Measuring what matters: A scalable framework for application-level quantum benchmarking",
+   "publication_date": "2026-04-13",
+   "type": "preprint",
+   "primary_location": {
+    "source": {
+     "display_name": "arXiv (Cornell University)"
+    }
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Willie Aboumrad"
+     },
+     "raw_author_name": "Willie Aboumrad"
+    },
+    {
+     "author": {
+      "display_name": "Claudio Girotto"
+     },
+     "raw_author_name": "Claudio Girotto"
+    },
+    {
+     "author": {
+      "display_name": "Joshua Goings"
+     },
+     "raw_author_name": "Joshua Goings"
+    },
+    {
+     "author": {
+      "display_name": "Luning Zhao"
+     },
+     "raw_author_name": "Luning Zhao"
+    },
+    {
+     "author": {
+      "display_name": "Miguel Angel Lopez-Ruiz"
+     },
+     "raw_author_name": "Miguel Angel Lopez-Ruiz"
+    },
+    {
+     "author": {
+      "display_name": "Daiwei Zhu"
+     },
+     "raw_author_name": "Daiwei Zhu"
+    },
+    {
+     "author": {
+      "display_name": "Ananth Kaushik"
+     },
+     "raw_author_name": "Ananth Kaushik"
+    },
+    {
+     "author": {
+      "display_name": "Sayonee Ray"
+     },
+     "raw_author_name": "Sayonee Ray"
+    },
+    {
+     "author": {
+      "display_name": "Samwel Sekwao"
+     },
+     "raw_author_name": "Samwel Sekwao"
+    },
+    {
+     "author": {
+      "display_name": "Jason Iaconis"
+     },
+     "raw_author_name": "Jason Iaconis"
+    },
+    {
+     "author": {
+      "display_name": "Andrew Arrasmith"
+     },
+     "raw_author_name": "Andrew Arrasmith"
+    },
+    {
+     "author": {
+      "display_name": "Andrii Maksymov"
+     },
+     "raw_author_name": "Andrii Maksymov"
+    },
+    {
+     "author": {
+      "display_name": "Yvette de Sereville"
+     },
+     "raw_author_name": "Yvette de Sereville"
+    },
+    {
+     "author": {
+      "display_name": "Felix Tripier"
+     },
+     "raw_author_name": "Felix Tripier"
+    },
+    {
+     "author": {
+      "display_name": "Far McKon"
+     },
+     "raw_author_name": "Far McKon"
+    },
+    {
+     "author": {
+      "display_name": "Coleman Collins"
+     },
+     "raw_author_name": "Coleman Collins"
+    },
+    {
+     "author": {
+      "display_name": "Evgeny Epifanovsky"
+     },
+     "raw_author_name": "Evgeny Epifanovsky"
+    },
+    {
+     "author": {
+      "display_name": "Masako Yamada"
+     },
+     "raw_author_name": "Masako Yamada"
+    },
+    {
+     "author": {
+      "display_name": "Martin Roetteler"
+     },
+     "raw_author_name": "Martin Roetteler"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.jctc.5c01351",
+   "title": "Molecular Properties in Quantum-Classical Auxiliary-Field Quantum Monte Carlo: Correlated Sampling with Application to Accurate Nuclear Forces",
+   "publication_date": "2025-12-11",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "Journal of Chemical Theory and Computation"
+    }
+   },
+   "biblio": {
+    "volume": "21",
+    "issue": "24",
+    "first_page": "12573",
+    "last_page": "12591"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Kyujin Shin"
+     },
+     "raw_author_name": "Kyujin Shin"
+    },
+    {
+     "author": {
+      "display_name": "Seunghyo Noh"
+     },
+     "raw_author_name": "Seunghyo Noh"
+    },
+    {
+     "author": {
+      "display_name": "Woomin Kyoung"
+     },
+     "raw_author_name": "Woomin Kyoung"
+    },
+    {
+     "author": {
+      "display_name": "Donghwi Kim"
+     },
+     "raw_author_name": "Donghwi Kim"
+    },
+    {
+     "author": {
+      "display_name": "Jihye Baek"
+     },
+     "raw_author_name": "Jihye Baek"
+    },
+    {
+     "author": {
+      "display_name": "Martin Roetteler"
+     },
+     "raw_author_name": "Martin Roetteler"
+    },
+    {
+     "author": {
+      "display_name": "Evgeny Epifanovsky"
+     },
+     "raw_author_name": "Evgeny Epifanovsky"
+    },
+    {
+     "author": {
+      "display_name": "Luning Zhao"
+     },
+     "raw_author_name": "Luning Zhao"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1038/s41534-024-00871-4",
+   "title": "Enhancing the electron pair approximation with measurements on trapped-ion quantum computers",
+   "publication_date": "2024-08-13",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "npj Quantum Information"
+    }
+   },
+   "biblio": {
+    "volume": "10",
+    "issue": "1",
+    "first_page": "76",
+    "last_page": "76"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Luning Zhao"
+     },
+     "raw_author_name": "Luning Zhao"
+    },
+    {
+     "author": {
+      "display_name": "Qingfeng Wang"
+     },
+     "raw_author_name": "Qingfeng Wang"
+    },
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Kyujin Shin"
+     },
+     "raw_author_name": "Kyujin Shin"
+    },
+    {
+     "author": {
+      "display_name": "Woomin Kyoung"
+     },
+     "raw_author_name": "Woomin Kyoung"
+    },
+    {
+     "author": {
+      "display_name": "Seunghyo Noh"
+     },
+     "raw_author_name": "Seunghyo Noh"
+    },
+    {
+     "author": {
+      "display_name": "Young Min Rhee"
+     },
+     "raw_author_name": "Young Min Rhee"
+    },
+    {
+     "author": {
+      "display_name": "Kyungmin Kim"
+     },
+     "raw_author_name": "Kyungmin Kim"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.48550/arxiv.2402.08985",
+   "title": "Quantum Algorithm Exploration using Application-Oriented Performance Benchmarks",
+   "publication_date": "2024-02-14",
+   "type": "preprint",
+   "primary_location": {
+    "source": {
+     "display_name": "arXiv (Cornell University)"
+    }
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Thomas Lubinski"
+     },
+     "raw_author_name": "Thomas Lubinski"
+    },
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Karl Mayer"
+     },
+     "raw_author_name": "Karl Mayer"
+    },
+    {
+     "author": {
+      "display_name": "Sonika Johri"
+     },
+     "raw_author_name": "Sonika Johri"
+    },
+    {
+     "author": {
+      "display_name": "Nithin Reddy"
+     },
+     "raw_author_name": "Nithin Reddy"
+    },
+    {
+     "author": {
+      "display_name": "Aman Mehta"
+     },
+     "raw_author_name": "Aman Mehta"
+    },
+    {
+     "author": {
+      "display_name": "Niranjan Bhatia"
+     },
+     "raw_author_name": "Niranjan Bhatia"
+    },
+    {
+     "author": {
+      "display_name": "Sonny Rappaport"
+     },
+     "raw_author_name": "Sonny Rappaport"
+    },
+    {
+     "author": {
+      "display_name": "Daniel Mills"
+     },
+     "raw_author_name": "Daniel Mills"
+    },
+    {
+     "author": {
+      "display_name": "Charles H Baldwin"
+     },
+     "raw_author_name": "Charles H Baldwin"
+    },
+    {
+     "author": {
+      "display_name": "Luning Zhao"
+     },
+     "raw_author_name": "Luning Zhao"
+    },
+    {
+     "author": {
+      "display_name": "Aaron Barbosa"
+     },
+     "raw_author_name": "Aaron Barbosa"
+    },
+    {
+     "author": {
+      "display_name": "Smarak Maity"
+     },
+     "raw_author_name": "Smarak Maity"
+    },
+    {
+     "author": {
+      "display_name": "Pranav S Mundada"
+     },
+     "raw_author_name": "Pranav S Mundada"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.48550/arxiv.2311.01242",
+   "title": "Pushing the Limits of Quantum Computing for Simulating PFAS Chemistry",
+   "publication_date": "2023-11-02",
+   "type": "preprint",
+   "primary_location": {
+    "source": {
+     "display_name": "arXiv (Cornell University)"
+    }
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Emil Dimitrov"
+     },
+     "raw_author_name": "Emil Dimitrov"
+    },
+    {
+     "author": {
+      "display_name": "Goar Sanchez-Sanz"
+     },
+     "raw_author_name": "Goar Sanchez-Sanz"
+    },
+    {
+     "author": {
+      "display_name": "James Nelson"
+     },
+     "raw_author_name": "James Nelson"
+    },
+    {
+     "author": {
+      "display_name": "Lee O'Riordan"
+     },
+     "raw_author_name": "Lee O'Riordan"
+    },
+    {
+     "author": {
+      "display_name": "Myles Doyle"
+     },
+     "raw_author_name": "Myles Doyle"
+    },
+    {
+     "author": {
+      "display_name": "Sean Courtney"
+     },
+     "raw_author_name": "Sean Courtney"
+    },
+    {
+     "author": {
+      "display_name": "Venkatesh Kannan"
+     },
+     "raw_author_name": "Venkatesh Kannan"
+    },
+    {
+     "author": {
+      "display_name": "Hassan Naseri"
+     },
+     "raw_author_name": "Hassan Naseri"
+    },
+    {
+     "author": {
+      "display_name": "Alberto Garcia Garcia"
+     },
+     "raw_author_name": "Alberto Garcia Garcia"
+    },
+    {
+     "author": {
+      "display_name": "James Tricker"
+     },
+     "raw_author_name": "James Tricker"
+    },
+    {
+     "author": {
+      "display_name": "Marisa Faraggi"
+     },
+     "raw_author_name": "Marisa Faraggi"
+    },
+    {
+     "author": {
+      "display_name": "Joshua Goings"
+     },
+     "raw_author_name": "Joshua Goings"
+    },
+    {
+     "author": {
+      "display_name": "Luning Zhao"
+     },
+     "raw_author_name": "Luning Zhao"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1109/qce57702.2023.10187",
+   "title": "Molecular Symmetry in VQE: A Dual Approach for Trapped-Ion Simulations of Benzene",
+   "publication_date": "2023-09-17",
+   "type": "conference-paper",
+   "primary_location": {
+    "source": {
+     "display_name": "IEEE International Conference on Quantum Computing and Engineering (QCE)"
+    }
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "76",
+    "last_page": "82"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Joshua Goings"
+     },
+     "raw_author_name": "Joshua Goings"
+    },
+    {
+     "author": {
+      "display_name": "Luning Zhao"
+     },
+     "raw_author_name": "Luning Zhao"
+    },
+    {
+     "author": {
+      "display_name": "Jacek Jakowski"
+     },
+     "raw_author_name": "Jacek Jakowski"
+    },
+    {
+     "author": {
+      "display_name": "Titus Morris"
+     },
+     "raw_author_name": "Titus Morris"
+    },
+    {
+     "author": {
+      "display_name": "Raphael Pooser"
+     },
+     "raw_author_name": "Raphael Pooser"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1038/s41534-023-00730-8",
+   "title": "Orbital-optimized pair-correlated electron simulations on trapped-ion quantum computers",
+   "publication_date": "2023-06-23",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "npj Quantum Information"
+    }
+   },
+   "biblio": {
+    "volume": "9",
+    "issue": "1",
+    "first_page": "60",
+    "last_page": "60"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Luning Zhao"
+     },
+     "raw_author_name": "Luning Zhao"
+    },
+    {
+     "author": {
+      "display_name": "Joshua Goings"
+     },
+     "raw_author_name": "Joshua Goings"
+    },
+    {
+     "author": {
+      "display_name": "Kyujin Shin"
+     },
+     "raw_author_name": "Kyujin Shin"
+    },
+    {
+     "author": {
+      "display_name": "Woomin Kyoung"
+     },
+     "raw_author_name": "Woomin Kyoung"
+    },
+    {
+     "author": {
+      "display_name": "Johanna I Fuks"
+     },
+     "raw_author_name": "Johanna I Fuks"
+    },
+    {
+     "author": {
+      "display_name": "June-Koo Kevin Rhee"
+     },
+     "raw_author_name": "June-Koo Kevin Rhee"
+    },
+    {
+     "author": {
+      "display_name": "Young Min Rhee"
+     },
+     "raw_author_name": "Young Min Rhee"
+    },
+    {
+     "author": {
+      "display_name": "Kenneth Wright"
+     },
+     "raw_author_name": "Kenneth Wright"
+    },
+    {
+     "author": {
+      "display_name": "Jason Nguyen"
+     },
+     "raw_author_name": "Jason Nguyen"
+    },
+    {
+     "author": {
+      "display_name": "Jungsang Kim"
+     },
+     "raw_author_name": "Jungsang Kim"
+    },
+    {
+     "author": {
+      "display_name": "Sonika Johri"
+     },
+     "raw_author_name": "Sonika Johri"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1103/physrevresearch.4.043210",
+   "title": "Efficient quantum computation of molecular forces and other energy gradients",
+   "publication_date": "2022-12-26",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "Physical Review Research"
+    }
+   },
+   "biblio": {
+    "volume": "4",
+    "issue": "4",
+    "first_page": "043210",
+    "last_page": "043210"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Thomas E O'Brien"
+     },
+     "raw_author_name": "Thomas E O'Brien"
+    },
+    {
+     "author": {
+      "display_name": "Michael Streif"
+     },
+     "raw_author_name": "Michael Streif"
+    },
+    {
+     "author": {
+      "display_name": "Nicholas C Rubin"
+     },
+     "raw_author_name": "Nicholas C Rubin"
+    },
+    {
+     "author": {
+      "display_name": "Raffaele Santagati"
+     },
+     "raw_author_name": "Raffaele Santagati"
+    },
+    {
+     "author": {
+      "display_name": "Yuan Su"
+     },
+     "raw_author_name": "Yuan Su"
+    },
+    {
+     "author": {
+      "display_name": "William J Huggins"
+     },
+     "raw_author_name": "William J Huggins"
+    },
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Nikolaj Moll"
+     },
+     "raw_author_name": "Nikolaj Moll"
+    },
+    {
+     "author": {
+      "display_name": "Elica Kyoseva"
+     },
+     "raw_author_name": "Elica Kyoseva"
+    },
+    {
+     "author": {
+      "display_name": "Matthias Degroote"
+     },
+     "raw_author_name": "Matthias Degroote"
+    },
+    {
+     "author": {
+      "display_name": "Christofer S Tautermann"
+     },
+     "raw_author_name": "Christofer S Tautermann"
+    },
+    {
+     "author": {
+      "display_name": "Joonho Lee"
+     },
+     "raw_author_name": "Joonho Lee"
+    },
+    {
+     "author": {
+      "display_name": "Dominic W Berry"
+     },
+     "raw_author_name": "Dominic W Berry"
+    },
+    {
+     "author": {
+      "display_name": "Nathan Wiebe"
+     },
+     "raw_author_name": "Nathan Wiebe"
+    },
+    {
+     "author": {
+      "display_name": "Ryan Babbush"
+     },
+     "raw_author_name": "Ryan Babbush"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1073/pnas.2203533119",
+   "title": "Reliably assessing the electronic structure of cytochrome P450 on today’s classical computers and tomorrow’s quantum computers",
+   "publication_date": "2022-09-12",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "Proceedings of the National Academy of Sciences"
+    }
+   },
+   "biblio": {
+    "volume": "119",
+    "issue": "38",
+    "first_page": "e2203533119",
+    "last_page": "e2203533119"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Alec White"
+     },
+     "raw_author_name": "Alec White"
+    },
+    {
+     "author": {
+      "display_name": "Joonho Lee"
+     },
+     "raw_author_name": "Joonho Lee"
+    },
+    {
+     "author": {
+      "display_name": "Christofer S Tautermann"
+     },
+     "raw_author_name": "Christofer S Tautermann"
+    },
+    {
+     "author": {
+      "display_name": "Matthias Degroote"
+     },
+     "raw_author_name": "Matthias Degroote"
+    },
+    {
+     "author": {
+      "display_name": "Craig Gidney"
+     },
+     "raw_author_name": "Craig Gidney"
+    },
+    {
+     "author": {
+      "display_name": "Toru Shiozaki"
+     },
+     "raw_author_name": "Toru Shiozaki"
+    },
+    {
+     "author": {
+      "display_name": "Ryan Babbush"
+     },
+     "raw_author_name": "Ryan Babbush"
+    },
+    {
+     "author": {
+      "display_name": "Nicholas C Rubin"
+     },
+     "raw_author_name": "Nicholas C Rubin"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.jcim.2c00373",
+   "title": "Exploring Potential Energy Surfaces Using Reinforcement Machine Learning",
+   "publication_date": "2022-06-16",
+   "type": "review",
+   "primary_location": {
+    "source": {
+     "display_name": "Journal of Chemical Information and Modeling"
+    }
+   },
+   "biblio": {
+    "volume": "62",
+    "issue": "13",
+    "first_page": "3169",
+    "last_page": "3179"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Alexis W Mills"
+     },
+     "raw_author_name": "Alexis W Mills"
+    },
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "David Beck"
+     },
+     "raw_author_name": "David Beck"
+    },
+    {
+     "author": {
+      "display_name": "Chao Yang"
+     },
+     "raw_author_name": "Chao Yang"
+    },
+    {
+     "author": {
+      "display_name": "Xiaosong Li"
+     },
+     "raw_author_name": "Xiaosong Li"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1063/5.0068734",
+   "title": "Determination of the SmO+ bond energy by threshold photodissociation of the cryogenically cooled ion",
+   "publication_date": "2021-11-01",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "The Journal of Chemical Physics"
+    }
+   },
+   "biblio": {
+    "volume": "155",
+    "issue": "17",
+    "first_page": "174303",
+    "last_page": "174303"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Anton Lachowicz"
+     },
+     "raw_author_name": "Anton Lachowicz"
+    },
+    {
+     "author": {
+      "display_name": "Evan H Perez"
+     },
+     "raw_author_name": "Evan H Perez"
+    },
+    {
+     "author": {
+      "display_name": "Nicholas S Shuman"
+     },
+     "raw_author_name": "Nicholas S Shuman"
+    },
+    {
+     "author": {
+      "display_name": "Shaun G Ard"
+     },
+     "raw_author_name": "Shaun G Ard"
+    },
+    {
+     "author": {
+      "display_name": "Albert A Viggiano"
+     },
+     "raw_author_name": "Albert A Viggiano"
+    },
+    {
+     "author": {
+      "display_name": "P B Armentrout"
+     },
+     "raw_author_name": "P B Armentrout"
+    },
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Prachi Sharma"
+     },
+     "raw_author_name": "Prachi Sharma"
+    },
+    {
+     "author": {
+      "display_name": "Xiaosong Li"
+     },
+     "raw_author_name": "Xiaosong Li"
+    },
+    {
+     "author": {
+      "display_name": "Mark A Johnson"
+     },
+     "raw_author_name": "Mark A Johnson"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.jctc.1c00010",
+   "title": "Reinforcement Learning Configuration Interaction",
+   "publication_date": "2021-08-23",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "Journal of Chemical Theory and Computation"
+    }
+   },
+   "biblio": {
+    "volume": "17",
+    "issue": "9",
+    "first_page": "5482",
+    "last_page": "5491"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Hang Hu"
+     },
+     "raw_author_name": "Hang Hu"
+    },
+    {
+     "author": {
+      "display_name": "Chao Yang"
+     },
+     "raw_author_name": "Chao Yang"
+    },
+    {
+     "author": {
+      "display_name": "Xiaosong Li"
+     },
+     "raw_author_name": "Xiaosong Li"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1021/jacs.0c10474",
+   "title": "Role of Intact Hydrogen-Bond Networks in Multiproton-Coupled Electron Transfer",
+   "publication_date": "2020-12-18",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "Journal of the American Chemical Society"
+    }
+   },
+   "biblio": {
+    "volume": "142",
+    "issue": "52",
+    "first_page": "21842",
+    "last_page": "21851"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Walter D Guerra"
+     },
+     "raw_author_name": "Walter D Guerra"
+    },
+    {
+     "author": {
+      "display_name": "Emmanuel Odella"
+     },
+     "raw_author_name": "Emmanuel Odella"
+    },
+    {
+     "author": {
+      "display_name": "Maxim Secor"
+     },
+     "raw_author_name": "Maxim Secor"
+    },
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "María N Urrutia"
+     },
+     "raw_author_name": "María N Urrutia"
+    },
+    {
+     "author": {
+      "display_name": "Brian L Wadsworth"
+     },
+     "raw_author_name": "Brian L Wadsworth"
+    },
+    {
+     "author": {
+      "display_name": "Miguel Gervaldo"
+     },
+     "raw_author_name": "Miguel Gervaldo"
+    },
+    {
+     "author": {
+      "display_name": "Leónides E Sereno"
+     },
+     "raw_author_name": "Leónides E Sereno"
+    },
+    {
+     "author": {
+      "display_name": "Thomas A Moore"
+     },
+     "raw_author_name": "Thomas A Moore"
+    },
+    {
+     "author": {
+      "display_name": "Gary F Moore"
+     },
+     "raw_author_name": "Gary F Moore"
+    },
+    {
+     "author": {
+      "display_name": "Sharon Hammes-Schiffer"
+     },
+     "raw_author_name": "Sharon Hammes-Schiffer"
+    },
+    {
+     "author": {
+      "display_name": "Ana L Moore"
+     },
+     "raw_author_name": "Ana L Moore"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1073/pnas.2016719117",
+   "title": "Formation of an unusual glutamine tautomer in a blue light using flavin photocycle characterizes the light-adapted state",
+   "publication_date": "2020-10-09",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "Proceedings of the National Academy of Sciences"
+    }
+   },
+   "biblio": {
+    "volume": "117",
+    "issue": "43",
+    "first_page": "26626",
+    "last_page": "26632"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Pengfei Li"
+     },
+     "raw_author_name": "Pengfei Li"
+    },
+    {
+     "author": {
+      "display_name": "Qiwen Zhu"
+     },
+     "raw_author_name": "Qiwen Zhu"
+    },
+    {
+     "author": {
+      "display_name": "Sharon Hammes-Schiffer"
+     },
+     "raw_author_name": "Sharon Hammes-Schiffer"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1021/acscentsci.0c00756",
+   "title": "Nonequilibrium Dynamics of Proton-Coupled Electron Transfer in Proton Wires: Concerted but Asynchronous Mechanisms",
+   "publication_date": "2020-09-08",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "ACS Central Science"
+    }
+   },
+   "biblio": {
+    "volume": "6",
+    "issue": "9",
+    "first_page": "1594",
+    "last_page": "1601"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Sharon Hammes-Schiffer"
+     },
+     "raw_author_name": "Sharon Hammes-Schiffer"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.5517/ccdc.csd.cc2424ky",
+   "title": "CCDC 1968269: Experimental Crystal Structure Determination",
+   "publication_date": "2020-03-26",
+   "type": "dataset",
+   "primary_location": {
+    "source": {
+     "display_name": "The Cambridge Structural Database"
+    }
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Emmanuel Odella"
+     },
+     "raw_author_name": "Emmanuel Odella"
+    },
+    {
+     "author": {
+      "display_name": "Sabrina Jimena Mora"
+     },
+     "raw_author_name": "Sabrina Jimena Mora"
+    },
+    {
+     "author": {
+      "display_name": "Brian L. Wadsworth"
+     },
+     "raw_author_name": "Brian L. Wadsworth"
+    },
+    {
+     "author": {
+      "display_name": "Joshua J. Goings"
+     },
+     "raw_author_name": "Joshua J. Goings"
+    },
+    {
+     "author": {
+      "display_name": "Miguel A. Gervaldo"
+     },
+     "raw_author_name": "Miguel A. Gervaldo"
+    },
+    {
+     "author": {
+      "display_name": "Leonides Sereno"
+     },
+     "raw_author_name": "Leonides Sereno"
+    },
+    {
+     "author": {
+      "display_name": "Thomas L. Groy"
+     },
+     "raw_author_name": "Thomas L. Groy"
+    },
+    {
+     "author": {
+      "display_name": "Devens Gust"
+     },
+     "raw_author_name": "Devens Gust"
+    },
+    {
+     "author": {
+      "display_name": "Thomas A. Moore"
+     },
+     "raw_author_name": "Thomas A. Moore"
+    },
+    {
+     "author": {
+      "display_name": "Gary F. Moore"
+     },
+     "raw_author_name": "Gary F. Moore"
+    },
+    {
+     "author": {
+      "display_name": "Sharon Hammes‐Schiffer"
+     },
+     "raw_author_name": "Sharon Hammes‐Schiffer"
+    },
+    {
+     "author": {
+      "display_name": "Ana L. Moore"
+     },
+     "raw_author_name": "Ana L. Moore"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.5517/ccdc.csd.cc2424lz",
+   "title": "CCDC 1968270: Experimental Crystal Structure Determination",
+   "publication_date": "2020-03-26",
+   "type": "dataset",
+   "primary_location": {
+    "source": {
+     "display_name": "The Cambridge Structural Database"
+    }
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Emmanuel Odella"
+     },
+     "raw_author_name": "Emmanuel Odella"
+    },
+    {
+     "author": {
+      "display_name": "Sabrina Jimena Mora"
+     },
+     "raw_author_name": "Sabrina Jimena Mora"
+    },
+    {
+     "author": {
+      "display_name": "Brian L. Wadsworth"
+     },
+     "raw_author_name": "Brian L. Wadsworth"
+    },
+    {
+     "author": {
+      "display_name": "Joshua J. Goings"
+     },
+     "raw_author_name": "Joshua J. Goings"
+    },
+    {
+     "author": {
+      "display_name": "Miguel A. Gervaldo"
+     },
+     "raw_author_name": "Miguel A. Gervaldo"
+    },
+    {
+     "author": {
+      "display_name": "Leonides Sereno"
+     },
+     "raw_author_name": "Leonides Sereno"
+    },
+    {
+     "author": {
+      "display_name": "Thomas L. Groy"
+     },
+     "raw_author_name": "Thomas L. Groy"
+    },
+    {
+     "author": {
+      "display_name": "Devens Gust"
+     },
+     "raw_author_name": "Devens Gust"
+    },
+    {
+     "author": {
+      "display_name": "Thomas A. Moore"
+     },
+     "raw_author_name": "Thomas A. Moore"
+    },
+    {
+     "author": {
+      "display_name": "Gary F. Moore"
+     },
+     "raw_author_name": "Gary F. Moore"
+    },
+    {
+     "author": {
+      "display_name": "Sharon Hammes‐Schiffer"
+     },
+     "raw_author_name": "Sharon Hammes‐Schiffer"
+    },
+    {
+     "author": {
+      "display_name": "Ana L. Moore"
+     },
+     "raw_author_name": "Ana L. Moore"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1039/c9sc06010c",
+   "title": "Proton-coupled electron transfer across benzimidazole bridges in bioinspired proton wires",
+   "publication_date": "2020-03-20",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "Chemical Science"
+    }
+   },
+   "biblio": {
+    "volume": "11",
+    "issue": "15",
+    "first_page": "3820",
+    "last_page": "3828"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Emmanuel Odella"
+     },
+     "raw_author_name": "Emmanuel Odella"
+    },
+    {
+     "author": {
+      "display_name": "S Jimena Mora"
+     },
+     "raw_author_name": "S Jimena Mora"
+    },
+    {
+     "author": {
+      "display_name": "Brian L Wadsworth"
+     },
+     "raw_author_name": "Brian L Wadsworth"
+    },
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Miguel A Gervaldo"
+     },
+     "raw_author_name": "Miguel A Gervaldo"
+    },
+    {
+     "author": {
+      "display_name": "Leonides E Sereno"
+     },
+     "raw_author_name": "Leonides E Sereno"
+    },
+    {
+     "author": {
+      "display_name": "Thomas L Groy"
+     },
+     "raw_author_name": "Thomas L Groy"
+    },
+    {
+     "author": {
+      "display_name": "Devens Gust"
+     },
+     "raw_author_name": "Devens Gust"
+    },
+    {
+     "author": {
+      "display_name": "Thomas A Moore"
+     },
+     "raw_author_name": "Thomas A Moore"
+    },
+    {
+     "author": {
+      "display_name": "Gary F Moore"
+     },
+     "raw_author_name": "Gary F Moore"
+    },
+    {
+     "author": {
+      "display_name": "Sharon Hammes-Schiffer"
+     },
+     "raw_author_name": "Sharon Hammes-Schiffer"
+    },
+    {
+     "author": {
+      "display_name": "Ana L Moore"
+     },
+     "raw_author_name": "Ana L Moore"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1021/jacs.9b11196",
+   "title": "Early Photocycle of Slr1694 Blue-Light Using Flavin Photoreceptor Unraveled through Adiabatic Excited-State Quantum Mechanical/Molecular Mechanical Dynamics",
+   "publication_date": "2019-11-19",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "Journal of the American Chemical Society"
+    }
+   },
+   "biblio": {
+    "volume": "141",
+    "issue": "51",
+    "first_page": "20470",
+    "last_page": "20479"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Sharon Hammes-Schiffer"
+     },
+     "raw_author_name": "Sharon Hammes-Schiffer"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1002/wcms.1436",
+   "title": "The Chronus Quantum software package",
+   "publication_date": "2019-09-10",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "Wiley Interdisciplinary Reviews Computational Molecular Science"
+    }
+   },
+   "biblio": {
+    "volume": "10",
+    "issue": "2",
+    "first_page": "e1436",
+    "last_page": "e1436"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "David B Williams-Young"
+     },
+     "raw_author_name": "David B Williams-Young"
+    },
+    {
+     "author": {
+      "display_name": "Alessio Petrone"
+     },
+     "raw_author_name": "Alessio Petrone"
+    },
+    {
+     "author": {
+      "display_name": "Shichao Sun"
+     },
+     "raw_author_name": "Shichao Sun"
+    },
+    {
+     "author": {
+      "display_name": "Torin F Stetina"
+     },
+     "raw_author_name": "Torin F Stetina"
+    },
+    {
+     "author": {
+      "display_name": "Patrick Lestrange"
+     },
+     "raw_author_name": "Patrick Lestrange"
+    },
+    {
+     "author": {
+      "display_name": "Chad E Hoyer"
+     },
+     "raw_author_name": "Chad E Hoyer"
+    },
+    {
+     "author": {
+      "display_name": "Daniel R Nascimento"
+     },
+     "raw_author_name": "Daniel R Nascimento"
+    },
+    {
+     "author": {
+      "display_name": "Lauren Koulias"
+     },
+     "raw_author_name": "Lauren Koulias"
+    },
+    {
+     "author": {
+      "display_name": "Andrew Wildman"
+     },
+     "raw_author_name": "Andrew Wildman"
+    },
+    {
+     "author": {
+      "display_name": "Joseph Kasper"
+     },
+     "raw_author_name": "Joseph Kasper"
+    },
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Feizhi Ding"
+     },
+     "raw_author_name": "Feizhi Ding"
+    },
+    {
+     "author": {
+      "display_name": "A Eugene DePrince"
+     },
+     "raw_author_name": "A Eugene DePrince"
+    },
+    {
+     "author": {
+      "display_name": "Edward F Valeev"
+     },
+     "raw_author_name": "Edward F Valeev"
+    },
+    {
+     "author": {
+      "display_name": "Xiaosong Li"
+     },
+     "raw_author_name": "Xiaosong Li"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1021/jacs.9b06978",
+   "title": "Proton-Coupled Electron Transfer Drives Long-Range Proton Translocation in Bioinspired Systems",
+   "publication_date": "2019-08-07",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "Journal of the American Chemical Society"
+    }
+   },
+   "biblio": {
+    "volume": "141",
+    "issue": "36",
+    "first_page": "14057",
+    "last_page": "14061"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Emmanuel Odella"
+     },
+     "raw_author_name": "Emmanuel Odella"
+    },
+    {
+     "author": {
+      "display_name": "Brian L Wadsworth"
+     },
+     "raw_author_name": "Brian L Wadsworth"
+    },
+    {
+     "author": {
+      "display_name": "S Jimena Mora"
+     },
+     "raw_author_name": "S Jimena Mora"
+    },
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Mioy T Huynh"
+     },
+     "raw_author_name": "Mioy T Huynh"
+    },
+    {
+     "author": {
+      "display_name": "Devens Gust"
+     },
+     "raw_author_name": "Devens Gust"
+    },
+    {
+     "author": {
+      "display_name": "Thomas A Moore"
+     },
+     "raw_author_name": "Thomas A Moore"
+    },
+    {
+     "author": {
+      "display_name": "Gary F Moore"
+     },
+     "raw_author_name": "Gary F Moore"
+    },
+    {
+     "author": {
+      "display_name": "Sharon Hammes-Schiffer"
+     },
+     "raw_author_name": "Sharon Hammes-Schiffer"
+    },
+    {
+     "author": {
+      "display_name": "Ana L Moore"
+     },
+     "raw_author_name": "Ana L Moore"
+    }
+   ]
+  },
+  {
+   "doi": null,
+   "title": "Imaging excited states of nanomaterials",
+   "publication_date": "2019-03-05",
+   "type": "conference-abstract",
+   "primary_location": {
+    "source": {
+     "display_name": "Bulletin of the American Physical Society"
+    }
+   },
+   "biblio": {
+    "volume": "2019",
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Đức Anh Nguyễn"
+     },
+     "raw_author_name": "Đức Anh Nguyễn"
+    },
+    {
+     "author": {
+      "display_name": "Joshua J. Goings"
+     },
+     "raw_author_name": "Joshua J. Goings"
+    },
+    {
+     "author": {
+      "display_name": "Huy Dan Nguyen"
+     },
+     "raw_author_name": "Huy Dan Nguyen"
+    },
+    {
+     "author": {
+      "display_name": "Joseph Lyding"
+     },
+     "raw_author_name": "Joseph Lyding"
+    },
+    {
+     "author": {
+      "display_name": "Xiaosong Li"
+     },
+     "raw_author_name": "Xiaosong Li"
+    },
+    {
+     "author": {
+      "display_name": "Martin Gruebele"
+     },
+     "raw_author_name": "Martin Gruebele"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.jpcb.8b10973",
+   "title": "Electron-Coupled Double Proton Transfer in the Slr1694 BLUF Photoreceptor: A Multireference Electronic Structure Study",
+   "publication_date": "2018-12-19",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "The Journal of Physical Chemistry B"
+    }
+   },
+   "biblio": {
+    "volume": "123",
+    "issue": "2",
+    "first_page": "439",
+    "last_page": "447"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Elvira R Sayfutyarova"
+     },
+     "raw_author_name": "Elvira R Sayfutyarova"
+    },
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Sharon Hammes-Schiffer"
+     },
+     "raw_author_name": "Sharon Hammes-Schiffer"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1021/jacs.8b09724",
+   "title": "Controlling Proton-Coupled Electron Transfer in Bioinspired Artificial Photosynthetic Relays",
+   "publication_date": "2018-10-16",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "Journal of the American Chemical Society"
+    }
+   },
+   "biblio": {
+    "volume": "140",
+    "issue": "45",
+    "first_page": "15450",
+    "last_page": "15460"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Emmanuel Odella"
+     },
+     "raw_author_name": "Emmanuel Odella"
+    },
+    {
+     "author": {
+      "display_name": "S Jimena Mora"
+     },
+     "raw_author_name": "S Jimena Mora"
+    },
+    {
+     "author": {
+      "display_name": "Brian L Wadsworth"
+     },
+     "raw_author_name": "Brian L Wadsworth"
+    },
+    {
+     "author": {
+      "display_name": "Mioy T Huynh"
+     },
+     "raw_author_name": "Mioy T Huynh"
+    },
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Paul A Liddell"
+     },
+     "raw_author_name": "Paul A Liddell"
+    },
+    {
+     "author": {
+      "display_name": "Thomas L Groy"
+     },
+     "raw_author_name": "Thomas L Groy"
+    },
+    {
+     "author": {
+      "display_name": "Miguel Gervaldo"
+     },
+     "raw_author_name": "Miguel Gervaldo"
+    },
+    {
+     "author": {
+      "display_name": "Leónides E Sereno"
+     },
+     "raw_author_name": "Leónides E Sereno"
+    },
+    {
+     "author": {
+      "display_name": "Devens Gust"
+     },
+     "raw_author_name": "Devens Gust"
+    },
+    {
+     "author": {
+      "display_name": "Thomas A Moore"
+     },
+     "raw_author_name": "Thomas A Moore"
+    },
+    {
+     "author": {
+      "display_name": "Gary F Moore"
+     },
+     "raw_author_name": "Gary F Moore"
+    },
+    {
+     "author": {
+      "display_name": "Sharon Hammes-Schiffer"
+     },
+     "raw_author_name": "Sharon Hammes-Schiffer"
+    },
+    {
+     "author": {
+      "display_name": "Ana L Moore"
+     },
+     "raw_author_name": "Ana L Moore"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1021/jacs.8b07456",
+   "title": "Propensity for Proton Relay and Electrostatic Impact of Protein Reorganization in Slr1694 BLUF Photoreceptor",
+   "publication_date": "2018-10-08",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "Journal of the American Chemical Society"
+    }
+   },
+   "biblio": {
+    "volume": "140",
+    "issue": "45",
+    "first_page": "15241",
+    "last_page": "15251"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Clorice R Reinhardt"
+     },
+     "raw_author_name": "Clorice R Reinhardt"
+    },
+    {
+     "author": {
+      "display_name": "Sharon Hammes-Schiffer"
+     },
+     "raw_author_name": "Sharon Hammes-Schiffer"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1063/1.5012784",
+   "title": "Orientation-dependent imaging of electronically excited quantum dots",
+   "publication_date": "2018-02-07",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "The Journal of Chemical Physics"
+    }
+   },
+   "biblio": {
+    "volume": "148",
+    "issue": "6",
+    "first_page": "064701",
+    "last_page": "064701"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Duc Nguyen"
+     },
+     "raw_author_name": "Duc Nguyen"
+    },
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Huy A Nguyen"
+     },
+     "raw_author_name": "Huy A Nguyen"
+    },
+    {
+     "author": {
+      "display_name": "Joseph Lyding"
+     },
+     "raw_author_name": "Joseph Lyding"
+    },
+    {
+     "author": {
+      "display_name": "Xiaosong Li"
+     },
+     "raw_author_name": "Xiaosong Li"
+    },
+    {
+     "author": {
+      "display_name": "Martin Gruebele"
+     },
+     "raw_author_name": "Martin Gruebele"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.5517/ccdc.csd.cc210r61",
+   "title": "CCDC 1877552: Experimental Crystal Structure Determination",
+   "publication_date": "2018-01-01",
+   "type": "dataset",
+   "primary_location": {
+    "source": {
+     "display_name": "The Cambridge Structural Database"
+    }
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Emmanuel Odella"
+     },
+     "raw_author_name": "Emmanuel Odella"
+    },
+    {
+     "author": {
+      "display_name": "Sabrina Jimena Mora"
+     },
+     "raw_author_name": "Sabrina Jimena Mora"
+    },
+    {
+     "author": {
+      "display_name": "Brian L. Wadsworth"
+     },
+     "raw_author_name": "Brian L. Wadsworth"
+    },
+    {
+     "author": {
+      "display_name": "Mioy T. Huynh"
+     },
+     "raw_author_name": "Mioy T. Huynh"
+    },
+    {
+     "author": {
+      "display_name": "Joshua J. Goings"
+     },
+     "raw_author_name": "Joshua J. Goings"
+    },
+    {
+     "author": {
+      "display_name": "Paul A. Liddell"
+     },
+     "raw_author_name": "Paul A. Liddell"
+    },
+    {
+     "author": {
+      "display_name": "Thomas L. Groy"
+     },
+     "raw_author_name": "Thomas L. Groy"
+    },
+    {
+     "author": {
+      "display_name": "Miguel A. Gervaldo"
+     },
+     "raw_author_name": "Miguel A. Gervaldo"
+    },
+    {
+     "author": {
+      "display_name": "Leonides Sereno"
+     },
+     "raw_author_name": "Leonides Sereno"
+    },
+    {
+     "author": {
+      "display_name": "Devens Gust"
+     },
+     "raw_author_name": "Devens Gust"
+    },
+    {
+     "author": {
+      "display_name": "Thomas A. Moore"
+     },
+     "raw_author_name": "Thomas A. Moore"
+    },
+    {
+     "author": {
+      "display_name": "Gary F. Moore"
+     },
+     "raw_author_name": "Gary F. Moore"
+    },
+    {
+     "author": {
+      "display_name": "SharonHammes-Schiffer"
+     },
+     "raw_author_name": "SharonHammes-Schiffer"
+    },
+    {
+     "author": {
+      "display_name": "Ana L. Moore"
+     },
+     "raw_author_name": "Ana L. Moore"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1002/wcms.1341",
+   "title": "Real‐time time‐dependent electronic structure theory",
+   "publication_date": "2017-09-28",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "Wiley Interdisciplinary Reviews Computational Molecular Science"
+    }
+   },
+   "biblio": {
+    "volume": "8",
+    "issue": "1",
+    "first_page": "e1341",
+    "last_page": "e1341"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Patrick J Lestrange"
+     },
+     "raw_author_name": "Patrick J Lestrange"
+    },
+    {
+     "author": {
+      "display_name": "Xiaosong Li"
+     },
+     "raw_author_name": "Xiaosong Li"
+    }
+   ]
+  },
+  {
+   "doi": null,
+   "title": "Breaking Symmetry in Time-Dependent Electronic Structure Theory to Describe Spectroscopic Properties of Non-Collinear and Chiral Molecules",
+   "publication_date": "2017-08-11",
+   "type": "dissertation",
+   "primary_location": {
+    "source": {
+     "display_name": "ResearchWorks at the University of Washington (University of Washington)"
+    }
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Joshua J. Goings"
+     },
+     "raw_author_name": "Joshua J. Goings"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.jctc.7b00104",
+   "title": "Two-Component Noncollinear Time-Dependent Spin Density Functional Theory for Excited State Calculations",
+   "publication_date": "2017-05-17",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "Journal of Chemical Theory and Computation"
+    }
+   },
+   "biblio": {
+    "volume": "13",
+    "issue": "6",
+    "first_page": "2591",
+    "last_page": "2603"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Franco Egidi"
+     },
+     "raw_author_name": "Franco Egidi"
+    },
+    {
+     "author": {
+      "display_name": "Shichao Sun"
+     },
+     "raw_author_name": "Shichao Sun"
+    },
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Giovanni Scalmani"
+     },
+     "raw_author_name": "Giovanni Scalmani"
+    },
+    {
+     "author": {
+      "display_name": "Michael J Frisch"
+     },
+     "raw_author_name": "Michael J Frisch"
+    },
+    {
+     "author": {
+      "display_name": "Xiaosong Li"
+     },
+     "raw_author_name": "Xiaosong Li"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1002/qua.25398",
+   "title": "Current development of noncollinear electronic structure theory",
+   "publication_date": "2017-04-26",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "International Journal of Quantum Chemistry"
+    }
+   },
+   "biblio": {
+    "volume": "118",
+    "issue": "1",
+    "first_page": "e25398",
+    "last_page": "e25398"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Franco Egidi"
+     },
+     "raw_author_name": "Franco Egidi"
+    },
+    {
+     "author": {
+      "display_name": "Xiaosong Li"
+     },
+     "raw_author_name": "Xiaosong Li"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.jpclett.6b02424",
+   "title": "Can Quantized Vibrational Effects Be Obtained from Ehrenfest Mixed Quantum-Classical Dynamics?",
+   "publication_date": "2016-12-02",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "The Journal of Physical Chemistry Letters"
+    }
+   },
+   "biblio": {
+    "volume": "7",
+    "issue": "24",
+    "first_page": "5193",
+    "last_page": "5197"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "David B Lingerfelt"
+     },
+     "raw_author_name": "David B Lingerfelt"
+    },
+    {
+     "author": {
+      "display_name": "Xiaosong Li"
+     },
+     "raw_author_name": "Xiaosong Li"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.jctc.6b00693",
+   "title": "Accelerating Real-Time Time-Dependent Density Functional Theory with a Nonrecursive Chebyshev Expansion of the Quantum Propagator",
+   "publication_date": "2016-10-25",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "Journal of Chemical Theory and Computation"
+    }
+   },
+   "biblio": {
+    "volume": "12",
+    "issue": "11",
+    "first_page": "5333",
+    "last_page": "5338"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "David Williams-Young"
+     },
+     "raw_author_name": "David Williams-Young"
+    },
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Xiaosong Li"
+     },
+     "raw_author_name": "Xiaosong Li"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.jpca.6b10093",
+   "title": "Viewpoints on the 2016 Theory and Applications of Computational Chemistry Conference",
+   "publication_date": "2016-10-21",
+   "type": "editorial",
+   "primary_location": {
+    "source": {
+     "display_name": "The Journal of Physical Chemistry A"
+    }
+   },
+   "biblio": {
+    "volume": "120",
+    "issue": "43",
+    "first_page": "8485",
+    "last_page": "8487"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Tiecheng Zhou"
+     },
+     "raw_author_name": "Tiecheng Zhou"
+    },
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Zhou Lin"
+     },
+     "raw_author_name": "Zhou Lin"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1103/physrevb.94.165402",
+   "title": "Quantum confinement effects on optical transitions in nanodiamonds containing nitrogen vacancies",
+   "publication_date": "2016-10-03",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "Physical review. B./Physical review. B"
+    }
+   },
+   "biblio": {
+    "volume": "94",
+    "issue": "16",
+    "first_page": "165402",
+    "last_page": "165402"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Alessio Petrone"
+     },
+     "raw_author_name": "Alessio Petrone"
+    },
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Xiaosong Li"
+     },
+     "raw_author_name": "Xiaosong Li"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1063/1.4962422",
+   "title": "Real time propagation of the exact two component time-dependent density functional theory",
+   "publication_date": "2016-09-13",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "The Journal of Chemical Physics"
+    }
+   },
+   "biblio": {
+    "volume": "145",
+    "issue": "10",
+    "first_page": "104107",
+    "last_page": "104107"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Joseph M Kasper"
+     },
+     "raw_author_name": "Joseph M Kasper"
+    },
+    {
+     "author": {
+      "display_name": "Franco Egidi"
+     },
+     "raw_author_name": "Franco Egidi"
+    },
+    {
+     "author": {
+      "display_name": "Shichao Sun"
+     },
+     "raw_author_name": "Shichao Sun"
+    },
+    {
+     "author": {
+      "display_name": "Xiaosong Li"
+     },
+     "raw_author_name": "Xiaosong Li"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.jctc.6b00474",
+   "title": "Direct Atomic-Orbital-Based Relativistic Two-Component Linear Response Method for Calculating Excited-State Fine Structures",
+   "publication_date": "2016-07-19",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "Journal of Chemical Theory and Computation"
+    }
+   },
+   "biblio": {
+    "volume": "12",
+    "issue": "8",
+    "first_page": "3711",
+    "last_page": "3718"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Franco Egidi"
+     },
+     "raw_author_name": "Franco Egidi"
+    },
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Michael J Frisch"
+     },
+     "raw_author_name": "Michael J Frisch"
+    },
+    {
+     "author": {
+      "display_name": "Xiaosong Li"
+     },
+     "raw_author_name": "Xiaosong Li"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1063/1.4953668",
+   "title": "An atomic orbital based real-time time-dependent density functional theory for computing electronic circular dichroism band spectra",
+   "publication_date": "2016-06-15",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "The Journal of Chemical Physics"
+    }
+   },
+   "biblio": {
+    "volume": "144",
+    "issue": "23",
+    "first_page": "234102",
+    "last_page": "234102"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Xiaosong Li"
+     },
+     "raw_author_name": "Xiaosong Li"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1021/jacs.5b09272",
+   "title": "Imaging Excited Orbitals of Quantum Dots: Experiment and Electronic Structure Theory",
+   "publication_date": "2015-11-13",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "Journal of the American Chemical Society"
+    }
+   },
+   "biblio": {
+    "volume": "137",
+    "issue": "46",
+    "first_page": "14743",
+    "last_page": "14750"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Lea Nienhaus"
+     },
+     "raw_author_name": "Lea Nienhaus"
+    },
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Duc Nguyen"
+     },
+     "raw_author_name": "Duc Nguyen"
+    },
+    {
+     "author": {
+      "display_name": "Sarah Wieghold"
+     },
+     "raw_author_name": "Sarah Wieghold"
+    },
+    {
+     "author": {
+      "display_name": "Joseph W Lyding"
+     },
+     "raw_author_name": "Joseph W Lyding"
+    },
+    {
+     "author": {
+      "display_name": "Xiaosong Li"
+     },
+     "raw_author_name": "Xiaosong Li"
+    },
+    {
+     "author": {
+      "display_name": "Martin Gruebele"
+     },
+     "raw_author_name": "Martin Gruebele"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1063/1.4932540",
+   "title": "Approximate singly excited states from a two-component Hartree-Fock reference",
+   "publication_date": "2015-10-09",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "The Journal of Chemical Physics"
+    }
+   },
+   "biblio": {
+    "volume": "143",
+    "issue": "14",
+    "first_page": "144106",
+    "last_page": "144106"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Feizhi Ding"
+     },
+     "raw_author_name": "Feizhi Ding"
+    },
+    {
+     "author": {
+      "display_name": "Ernest R Davidson"
+     },
+     "raw_author_name": "Ernest R Davidson"
+    },
+    {
+     "author": {
+      "display_name": "Xiaosong Li"
+     },
+     "raw_author_name": "Xiaosong Li"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1063/1.4930985",
+   "title": "Ab initio two-component Ehrenfest dynamics",
+   "publication_date": "2015-09-16",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "The Journal of Chemical Physics"
+    }
+   },
+   "biblio": {
+    "volume": "143",
+    "issue": "11",
+    "first_page": "114105",
+    "last_page": "114105"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Feizhi Ding"
+     },
+     "raw_author_name": "Feizhi Ding"
+    },
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Hongbin Liu"
+     },
+     "raw_author_name": "Hongbin Liu"
+    },
+    {
+     "author": {
+      "display_name": "David B Lingerfelt"
+     },
+     "raw_author_name": "David B Lingerfelt"
+    },
+    {
+     "author": {
+      "display_name": "Xiaosong Li"
+     },
+     "raw_author_name": "Xiaosong Li"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.jctc.5b00459",
+   "title": "Energy-Specific Equation-of-Motion Coupled-Cluster Methods for High-Energy Excited States: Application to K-edge X-ray Absorption Spectroscopy",
+   "publication_date": "2015-08-13",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "Journal of Chemical Theory and Computation"
+    }
+   },
+   "biblio": {
+    "volume": "11",
+    "issue": "9",
+    "first_page": "4146",
+    "last_page": "4153"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Bo Peng"
+     },
+     "raw_author_name": "Bo Peng"
+    },
+    {
+     "author": {
+      "display_name": "Patrick J Lestrange"
+     },
+     "raw_author_name": "Patrick J Lestrange"
+    },
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Marco Caricato"
+     },
+     "raw_author_name": "Marco Caricato"
+    },
+    {
+     "author": {
+      "display_name": "Xiaosong Li"
+     },
+     "raw_author_name": "Xiaosong Li"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1063/1.4918561",
+   "title": "Stability of the complex generalized Hartree-Fock equations",
+   "publication_date": "2015-04-16",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "The Journal of Chemical Physics"
+    }
+   },
+   "biblio": {
+    "volume": "142",
+    "issue": "15",
+    "first_page": "154109",
+    "last_page": "154109"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Feizhi Ding"
+     },
+     "raw_author_name": "Feizhi Ding"
+    },
+    {
+     "author": {
+      "display_name": "Michael J Frisch"
+     },
+     "raw_author_name": "Michael J Frisch"
+    },
+    {
+     "author": {
+      "display_name": "Xiaosong Li"
+     },
+     "raw_author_name": "Xiaosong Li"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1063/1.4902884",
+   "title": "Ab initio non-relativistic spin dynamics",
+   "publication_date": "2014-12-04",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "The Journal of Chemical Physics"
+    }
+   },
+   "biblio": {
+    "volume": "141",
+    "issue": "21",
+    "first_page": "214111",
+    "last_page": "214111"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Feizhi Ding"
+     },
+     "raw_author_name": "Feizhi Ding"
+    },
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Michael J Frisch"
+     },
+     "raw_author_name": "Michael J Frisch"
+    },
+    {
+     "author": {
+      "display_name": "Xiaosong Li"
+     },
+     "raw_author_name": "Xiaosong Li"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1021/jp5090229",
+   "title": "Theoretical Characterization of Conduction-Band Electrons in Photodoped and Aluminum-Doped Zinc Oxide (AZO) Quantum Dots",
+   "publication_date": "2014-11-05",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "The Journal of Physical Chemistry C"
+    }
+   },
+   "biblio": {
+    "volume": "118",
+    "issue": "46",
+    "first_page": "26584",
+    "last_page": "26590"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Alina M Schimpf"
+     },
+     "raw_author_name": "Alina M Schimpf"
+    },
+    {
+     "author": {
+      "display_name": "Joseph W May"
+     },
+     "raw_author_name": "Joseph W May"
+    },
+    {
+     "author": {
+      "display_name": "Robert W Johns"
+     },
+     "raw_author_name": "Robert W Johns"
+    },
+    {
+     "author": {
+      "display_name": "Daniel R Gamelin"
+     },
+     "raw_author_name": "Daniel R Gamelin"
+    },
+    {
+     "author": {
+      "display_name": "Xiaosong Li"
+     },
+     "raw_author_name": "Xiaosong Li"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1063/1.4898709",
+   "title": "Assessment of low-scaling approximations to the equation of motion coupled-cluster singles and doubles equations",
+   "publication_date": "2014-10-28",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "The Journal of Chemical Physics"
+    }
+   },
+   "biblio": {
+    "volume": "141",
+    "issue": "16",
+    "first_page": "164116",
+    "last_page": "164116"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Marco Caricato"
+     },
+     "raw_author_name": "Marco Caricato"
+    },
+    {
+     "author": {
+      "display_name": "Michael J Frisch"
+     },
+     "raw_author_name": "Michael J Frisch"
+    },
+    {
+     "author": {
+      "display_name": "Xiaosong Li"
+     },
+     "raw_author_name": "Xiaosong Li"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1021/jp412779q",
+   "title": "Sorption of H2 to Open Metal Sites in a Metal–Organic Framework: A Symmetry-Adapted Perturbation Theory Analysis",
+   "publication_date": "2014-04-29",
+   "type": "article",
+   "primary_location": {
+    "source": {
+     "display_name": "The Journal of Physical Chemistry A"
+    }
+   },
+   "biblio": {
+    "volume": "118",
+    "issue": "35",
+    "first_page": "7411",
+    "last_page": "7417"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Joshua J Goings"
+     },
+     "raw_author_name": "Joshua J Goings"
+    },
+    {
+     "author": {
+      "display_name": "Suzanna M Ohlsen"
+     },
+     "raw_author_name": "Suzanna M Ohlsen"
+    },
+    {
+     "author": {
+      "display_name": "Kara M Blaisdell"
+     },
+     "raw_author_name": "Kara M Blaisdell"
+    },
+    {
+     "author": {
+      "display_name": "Daniel P Schofield"
+     },
+     "raw_author_name": "Daniel P Schofield"
+    }
+   ]
+  },
+  {
+   "doi": "https://doi.org/10.1016/b978-0-12-800536-1.00004-6",
+   "title": "Self-Consistent Field using Direct Inversion in Iterative Subspace Method and Quasi-Newton Vectors",
+   "publication_date": "2014-01-01",
+   "type": "book-chapter",
+   "primary_location": {
+    "source": {
+     "display_name": "Advances in quantum chemistry"
+    }
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "77",
+    "last_page": "86"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "J J Goings"
+     },
+     "raw_author_name": "J J Goings"
+    },
+    {
+     "author": {
+      "display_name": "F Ding"
+     },
+     "raw_author_name": "F Ding"
+    },
+    {
+     "author": {
+      "display_name": "X Li"
+     },
+     "raw_author_name": "X Li"
+    }
+   ]
+  }
+ ]
+}

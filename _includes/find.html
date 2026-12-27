@@ -1,0 +1,6 @@
+{%- comment -%}
+  Sets p to the paper with this DOI. arXiv DOIs are matched by arXiv number, so a featured
+  preprint is still found after it comes out in a journal and its DOI changes.
+{%- endcomment -%}
+{%- if include.doi contains "arXiv." -%}{%- assign num = include.doi | split: "arXiv." | last -%}{%- assign p = site.data.publications | where: "arxiv", num | first -%}
+{%- else -%}{%- assign p = site.data.publications | where: "doi", include.doi | first -%}{%- endif -%}

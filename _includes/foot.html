@@ -1,0 +1,12 @@
+{%- assign me = site.data.profile -%}
+<footer class="win foot">
+  <p>{{ me.contact }}</p>
+  <ul class="badges">
+    <li><a href="{{ me.links.linkedin }}" style="--c: #1f585c"><img src="{{ '/assets/img/i/im-16.png' | relative_url }}" alt="" width="16" height="16"><span><b>Write</b>LinkedIn</span></a></li>
+    <li><a href="{{ me.links.scholar }}" style="--c: #9c3b5e"><img src="{{ '/assets/img/i/papers-16.png' | relative_url }}" alt="" width="16" height="16"><span><b>Cited</b>Scholar</span></a></li>
+    <li><a href="{{ me.links.github }}" style="--c: #1d1726"><img src="{{ '/assets/img/i/night-16.png' | relative_url }}" alt="" width="16" height="16"><span><b>Code</b>GitHub</span></a></li>
+    <li><a href="{{ me.links.orcid }}" style="--c: #2c6a48"><img src="{{ '/assets/img/i/about-16.png' | relative_url }}" alt="" width="16" height="16"><span><b>ID</b>ORCID</span></a></li>
+    <li><a href="{{ '/atom.xml' | relative_url }}" style="--c: #b4532a"><img src="{{ '/assets/img/i/note-16.png' | relative_url }}" alt="" width="16" height="16"><span><b>News</b>RSS</span></a></li>
+  </ul>
+  <p class="meta">Normal termination of joshuagoings.com at {{ site.time | date: "%a %b %e %H:%M:%S %Y" }}. Papers last checked {{ site.data.status.last_checked | date: "%B %-d, %Y" }}.</p>
+</footer>

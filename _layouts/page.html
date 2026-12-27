@@ -1,8 +1,10 @@
 ---
-layout: default
+layout: base
 ---
-
-<div class="page">
-  <h1 class="page-title">{{ page.title }}</h1>
-  {{ content }}
-</div>
+<main id="main" class="win doc">
+  <header class="bar">{% if page.app %}<img src="{{ '/assets/img/i/' | append: page.app | append: '-16.png' | relative_url }}" alt="" width="16" height="16">{% endif %}<h1>{{ page.title }}</h1>{% if page.app %}<a class="cap" href="{{ '/' | relative_url }}#{{ page.app }}" aria-label="Open this in a window" title="Open in a window">&#xE002;</a>{% endif %}<a class="cap x" href="{{ '/' | relative_url }}" aria-label="Close this and go to the front page" title="Close">&#xE003;</a></header>
+  <div class="body" data-doc>
+{{ content }}
+  </div>
+  <p class="status"><span>Document: Done</span></p>
+</main>

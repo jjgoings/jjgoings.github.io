@@ -1,45 +1,57 @@
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-GKF7042TZR"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-GKF7042TZR');
-</script>
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta http-equiv="content-type" content="text/html; charset=utf-8">
-
-  <!-- Enable responsiveness on mobile devices-->
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
-
-  <title>
-    {% if page.title == "Home" %}
-      {{ site.title }} 
-    {% else %}
-      {{ page.title }} &middot; {{ site.title }}
-    {% endif %}
-  </title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.url == "/" %}{{ site.title }}, quantum chemist{% else %}{{ page.title | strip_html }} | {{ site.title }}{% endif %}</title>
   {% seo title=false %}
-
-  <!-- CSS -->
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css">
-  <link rel="stylesheet" href="{{ site.baseurl }}/public/css/poole.css">
-  <link rel="stylesheet" href="{{ site.baseurl }}/public/css/syntax.css">
-  <link rel="stylesheet" href="{{ site.baseurl }}/public/css/lanyon.css">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=PT+Serif:400,400italic,700%7CPT+Sans:400">
-
-  <!-- Icons -->
-  <link rel="apple-touch-icon-precomposed" sizes="40x40" href="{{ site.baseurl }}/public/apple-touch-icon-precomposed.png"> 
-  <link rel="icon" href="{{ site.baseurl}}/public/apple-touch-icon-precomposed.png"> 
-
-  <!-- RSS -->
-  <link rel="alternate" type="application/rss+xml" title="RSS" href="/atom.xml">
-
-  <!-- mathjax -->
-  <script type="text/javascript" async
-  src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/MathJax.js?config=TeX-MML-AM_CHTML">
+  {% if page.app == "papers" %}{% assign faces = "sans-17,serif-17-italic" | split: "," %}{% else %}{% assign faces = "" | split: "," %}{% endif %}{% for f in faces %}<link rel="preload" href="{{ '/assets/fonts/' | append: f | append: '.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  {% endfor %}{% if page.url == "/" %}
+  {% for f in site.static_files %}{% if f.path contains "/assets/js/" and f.name != "equations.js" %}<link rel="modulepreload" href="{{ f.path | relative_url }}">{% endif %}{% endfor %}{% endif %}
+  <script>try { if (JSON.parse(localStorage.fieldwork).smooth) document.documentElement.setAttribute("data-smooth", "") } catch {}</script>
+  {%- if page.url == "/" %}
+  <script>
+{% include almanac.js %}
+{
+  const page = document.documentElement.dataset;
+  const { season, candles } = almanac();
+  let chosen; // in the Display window
+  try { chosen = JSON.parse(localStorage.fieldwork).season } catch {}
+  page.season = chosen ?? season;
+  if (chosen === undefined && candles !== undefined) page.candles = candles;
+}
   </script>
-
+  {%- endif %}
+  <link rel="stylesheet" href="{{ '/assets/css/faces.css' | relative_url }}">
+  {%- if page.layout == "post" %}
+  <link rel="stylesheet" href="{{ '/assets/css/post.css' | relative_url }}">
+  {%- endif %}
+  <script>
+    // the type has come with that, but it takes a moment to unpack, so don't draw a page with no words on it meanwhile
+    {
+      const page = document.documentElement.classList;
+      const show = () => page.remove("blank");
+      page.add("blank");
+      Promise.all([...document.fonts].map((face) => face.load())).then(show, show);
+      setTimeout(show, 900);
+    }
+  </script>
+  <link rel="stylesheet" href="{{ '/assets/css/type.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/' | relative_url }}{% if page.url == "/" %}office{% else %}page{% endif %}.css">
+  {%- if page.layout == "post" %}{% if content contains "\(" or content contains "\[" %}
+  <script>{ const page = document.documentElement.classList; page.add("setting"); setTimeout(() => page.remove("setting"), 2500) }</script>
+  {%- endif %}{% endif %}
+  {%- if page.url == "/" %}
+  <noscript><style>#hall, #strip { display: none } body { overflow: auto; background: #775876 }</style></noscript>
+  {%- endif %}
+  <noscript><style>.needs-script { display: none !important }</style></noscript>
+  <link rel="icon" href="{{ '/assets/img/icon-16.png' | relative_url }}" type="image/png" sizes="16x16">
+  <link rel="icon" href="{{ '/assets/img/icon-48.png' | relative_url }}" type="image/png" sizes="48x48">
+  <link rel="apple-touch-icon" href="{{ '/assets/img/icon-180.png' | relative_url }}">
+  <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ '/atom.xml' | relative_url }}">
+  <meta name="theme-color" content="#cdc6b4">
+  {%- if page.url == "/" %}
+  {%- assign me = site.data.profile %}
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":{{ me.name | jsonify }},"url":{{ site.url | jsonify }},"jobTitle":{{ me.role | jsonify }},"worksFor":{"@type":"Organization","name":{{ me.org | jsonify }},"url":{{ me.org_url | jsonify }}},"image":{{ '/assets/img/portrait.jpg' | absolute_url | jsonify }},"description":{{ me.description | jsonify }},"alumniOf":[{% for e in site.data.cv.education %}{"@type":"CollegeOrUniversity","name":{{ e.school | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}],"knowsAbout":["Quantum computing","Quantum chemistry","Electronic structure theory","Machine learning","Scientific software"],"sameAs":[{% for l in me.links %}{{ l[1] | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}]}
+  </script>
+  {%- endif %}
 </head>

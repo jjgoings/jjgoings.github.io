@@ -1,6 +1,84 @@
 ---
-layout: default
-title: Home
+layout: front
+title: Joshua Goings
 ---
+{%- assign me = site.data.profile -%}
+{%- assign img = '/assets/img/i/' | relative_url -%}
+<!-- The building is in /assets/js. Start with walk.js. -->
+<a class="skip" href="{{ '/about/' | relative_url }}">Skip to a plain version of this site</a>
+<canvas id="hall" tabindex="-1" role="img" aria-label="An empty office hallway, late in the day. There is a balloon against the ceiling."></canvas>
+<main id="desk">
+{%- comment %} name, address, what it opens, icon {% endcomment %}
+{%- assign loose = "Hallway|#hallway|hallway|hall~Elevator|#elevator|elevator|lift~Lost &amp; Found|#lost|lost|lost~Ask|#ask|ask|ask~README.TXT|/readme.txt|readme|plain" | split: "~" %}
+<ul id="loose" class="icons">
+{%- for each in loose %}{% assign i = each | split: "|" %}
+<li{% if i[1] contains "#" %} class="needs-script"{% endif %}><a class="icon" href="{% if i[1] contains '#' %}{{ i[1] }}{% else %}{{ i[1] | relative_url }}{% endif %}" data-open="{{ i[2] }}"><i><img src="{{ img }}{{ i[3] }}.png" alt="" width="48" height="48"></i><span>{{ i[0] }}</span></a></li>
+{%- endfor %}
+</ul>
+<section class="win home" data-app="home" aria-labelledby="t-home">
+<header class="bar"><img src="{{ img }}about-16.png" alt="" width="16" height="16"><h1 id="t-home">Joshua Goings</h1><button type="button" class="cap needs-script" title="Minimize" aria-label="Minimize">&#xE000;</button></header>
+<div class="view"><div class="body">
+<div class="me">
+<img src="{{ '/assets/img/badge.png' | relative_url }}" width="88" height="108" alt="Josh Goings, smiling, arms folded">
+<div>
+<p class="big">{{ me.headline }}</p>
+<p class="job">I’m a quantum chemist and {{ me.role }} at&nbsp;<a href="{{ me.org_url }}">{{ me.org }}</a>.</p>
+<p class="reach"><a href="{{ me.links.linkedin }}">LinkedIn</a> <a href="{{ me.links.scholar }}">Scholar</a> <a href="{{ me.links.github }}">GitHub</a></p>
+</div>
+</div>
+{%- assign docs = "Papers|/publications/|papers~CV|/cv/|cv~About|/about/|about~Talks|/presentations/|talks~Archive|/archive/|archive" | split: "~" %}
+<ul class="icons well">
+{%- for each in docs %}{% assign i = each | split: "|" %}
+<li><a class="icon" href="{{ i[1] | relative_url }}" data-open="{{ i[2] }}"><i><img src="{{ img }}{{ i[2] }}.png" alt="" width="48" height="48"></i><span>{{ i[0] }}</span></a></li>
+{%- endfor %}
+</ul>
+</div></div>
+<footer class="status"><span data-occupancy>Occupancy: 1 of 2</span><span>{{ site.data.publications | size }} papers</span></footer>
+</section>
+</main>
 
+<div id="hud">
+<div id="leave"><button type="button" class="btn" id="back">Back to desk</button><button type="button" class="btn" id="ear2" aria-pressed="false" aria-label="Sound">♪</button></div>
+<button type="button" id="tell" aria-label="Your badge"></button>
+<button type="button" class="btn" id="act" hidden><span></span></button>
+<div id="panel" hidden></div>
+</div>
+<p id="caption" role="status" aria-live="polite"></p>
 
+{%- comment %} name with its underlined letter, what it opens {% endcomment %}
+{%- assign menu = "_Papers|papers~_CV|cv~_About Josh|about~_Talks|talks~Arc_hive|archive~-~As_k the night clerk|ask~_Who’s in|board~_Lost &amp; Found|lost~_Night shift|night~T_ime card|card~Th_ermostat|heat~Somebody’s home pa_ge|web~Hallwa_y|hallway~Ele_vator|elevator~The _field|field~-~_Display|display~_System|system~-~Plain _version|plain~Clock _out|out" | split: "~" %}
+<nav id="menu" aria-label="Programs" hidden>
+<span class="spine" aria-hidden="true">Fieldwork 2.0023</span>
+<ul>
+{%- for each in menu %}
+{%- if each == "-" %}
+<li><hr></li>
+{%- else %}{% assign i = each | split: "|" %}{% assign at = i[0] | split: "_" %}{% assign key = at[1] | slice: 0 %}{% assign rest = at[1] | remove_first: key %}
+{%- if i[1] == "hallway" %}{% assign pic = "hall" %}{% elsif i[1] == "elevator" %}{% assign pic = "lift" %}{% else %}{% assign pic = i[1] %}{% endif %}
+{%- if i[1] == "plain" %}{% assign plain = '/about/' | relative_url %}{% assign tag = 'a href="' | append: plain | append: '" data-plain' %}{% assign end = "a" %}{% else %}{% assign tag = 'button type="button" data-open="' | append: i[1] | append: '"' %}{% assign end = "button" %}{% endif %}
+<li><{{ tag }}><img src="{{ img }}{{ pic }}-16.png" alt="" width="16" height="16"><span>{{ at[0] }}<u>{{ key }}</u>{{ rest }}</span></{{ end }}></li>
+{%- endif %}
+{%- endfor %}
+</ul>
+</nav>
+<footer id="strip">
+<button type="button" id="punch" aria-expanded="false" aria-controls="menu"><img src="{{ img }}card-16.png" alt="" width="16" height="16"><span>Clock in</span></button>
+<div id="tasks"></div>
+<div class="tray"><button type="button" id="ear" aria-pressed="false" aria-label="Sound">♪</button><button type="button" id="spin" aria-label="Spin">↓</button><button type="button" id="clock">12:60</button></div>
+</footer>
+<script>
+  // so that these don't change in front of you when the rest of the scripts get here
+  document.getElementById("clock").textContent = new Date().toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" });
+  try {
+    const { spin, home } = JSON.parse(localStorage.fieldwork);
+    if (spin) document.getElementById("spin").textContent = spin;
+    if (home) document.querySelector("[data-occupancy]").textContent = "Occupancy: 2 of 2";
+  } catch {}
+</script>
+
+<template data-page="papers">{% include doc/papers.html %}</template>
+<template data-page="cv">{% include doc/cv.html %}</template>
+<template data-page="about">{% include doc/about.html %}</template>
+<template data-page="talks">{% include doc/talks.html %}</template>
+<template data-page="archive">{% include doc/archive.html %}</template>
+<script type="module" src="{{ '/assets/js/main.js' | relative_url }}"></script>

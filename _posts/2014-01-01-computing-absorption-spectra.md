@@ -3,7 +3,7 @@ layout: post
 title: Computing absorption spectra 
 ---
 
-[![Light_dispersion_conceptual_waves]({{ site.baseurl }}/assets/light_dispersion_conceptual_waves.gif?w=300)](http://joshuagoings.files.wordpress.com/2014/01/light_dispersion_conceptual_waves.gif)
+[![Light_dispersion_conceptual_waves]({{ site.baseurl }}/assets/light_dispersion_conceptual_waves.gif?w=300){: width="300" height="225"}](http://joshuagoings.files.wordpress.com/2014/01/light_dispersion_conceptual_waves.gif)
 
 _Ab initio_ calculations of UV-Vis spectra can be kind of daunting, and there are many methods available. Here are a few of the most popular methods you'll find in the literature (and in packages like Gaussian, or CFOUR, etc), along with my take on them.
 

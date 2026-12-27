@@ -1,0 +1,15 @@
+# PDF versions of archived posts. A new post can just say  pdf: /assets/whatever.pdf  at its top instead.
+/2013/05/02/alternate-derivation-of-linear-response-function/: /assets/responsefunction.pdf
+/2013/05/03/derivation-of-time-dependent-hartree-fock-tdhf-equations/: /assets/TDHF.pdf
+/2013/06/21/derivation-of-general-polarization-propagator-methods/: /assets/polarizationpropagator.pdf
+/2013/06/25/equation-of-motion-eom-derivation-of-rpa/: /assets/EOMRPA.pdf
+/2013/11/26/644/: /assets/Thouless_theorem.pdf
+/2014/03/18/understanding-the-relativistic-dirac-equation-for-a-free-particle/: /assets/dirac.pdf
+/2014/04/26/dirac-hartree-fock-equations/: /assets/dirac-hartree-fock.pdf
+/2014/04/27/kinetic-balance/: /assets/kinetic-balance.pdf
+/2014/07/29/linear-response-coupled-cluster/: /assets/lrcc.pdf
+/2014/10/14/broken-symmetries-in-hartree-fock/: /assets/ghf.pdf
+/2017/04/28/integrals/: /assets/integrals.pdf
+/2017/06/15/magnus/: /assets/magnus.pdf
+/2017/10/09/real-time-electronic-structure/: /assets/real-time-electronic-structure.pdf
+/2021/06/21/maximum-entropy-distributions/: /assets/Maximum_Entropy_Distributions.pdf

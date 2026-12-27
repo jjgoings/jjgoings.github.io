@@ -1,0 +1,727 @@
+/* The type, the colors, and what every page shares.
+
+   The faces are the X11 screen fonts, one file for each size, because a bitmap has only one. The number in each
+   name is the font-size that makes a font pixel exactly a CSS pixel, so never use one at any other size. The ones
+   that a page can't be drawn without are in faces.css; these can follow. They're made by scripts/make_type.py. Their license is in assets/fonts/X11-SCREEN-FONTS.txt. */
+
+@font-face {
+  font-family: S12;
+  src: url(../fonts/sans-12.woff2) format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: S12;
+  font-weight: 700;
+  src: url(../fonts/sans-12-bold.woff2) format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: S17;
+  src: url(../fonts/sans-17.woff2) format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: S25;
+  font-weight: 700;
+  src: url(../fonts/sans-25-bold.woff2) format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: S34;
+  font-weight: 700;
+  src: url(../fonts/sans-34-bold.woff2) format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: T14;
+  src: url(../fonts/serif-14.woff2) format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: T14;
+  font-style: italic;
+  src: url(../fonts/serif-14-italic.woff2) format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: T14;
+  font-weight: 700;
+  src: url(../fonts/serif-14-bold.woff2) format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: T17;
+  font-style: italic;
+  src: url(../fonts/serif-17-italic.woff2) format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: T17;
+  font-weight: 700;
+  font-style: italic;
+  src: url(../fonts/serif-17-bold-italic.woff2) format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: T20;
+  src: url(../fonts/serif-20.woff2) format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: T20;
+  font-weight: 700;
+  src: url(../fonts/serif-20-bold.woff2) format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: C14;
+  src: url(../fonts/mono-14.woff2) format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: C14;
+  font-weight: 700;
+  src: url(../fonts/mono-14-bold.woff2) format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: C17;
+  src: url(../fonts/mono-17.woff2) format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: Hand;
+  src: url(../fonts/hand.woff2) format("woff2");
+  font-display: block;
+}
+
+:root {
+  /* plastic, lit from the upper left */
+  --face: #cdc6b4;
+  --light: #e6dfce;
+  --hi: #fffdf5;
+  --shade: #8f8878;
+  --ink: #1d1726;
+  /* carpet, walls, balloon */
+  --teal: #1f585c;
+  --mauve: #775876;
+  --rose: #d8637a;
+  /* the two ends of a title bar, which change for the holidays (see the end of office.css) */
+  --near: var(--teal);
+  --far: #8a6289;
+  /* paper */
+  --page: #fffdf5;
+  --gray: #5b5463;
+  --link: #1414b8;
+  --been: #6b2a9c;
+
+  /* patterns, a dot at a time. Each is what one pixel does next to another, so see below for screens that can't.
+     They're a few dots each, so they're written out here (by scripts/make_icons.py) and nothing ever waits for one. */
+  --hatch: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAACCAYAAABytg0kAAAAHUlEQVR42gESAO3/Af/////Ox7UAAM3GtP//////eHINiuHBJRIAAAAASUVORK5CYII=)
+    0 0 / 2px;
+  --veil: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAACCAYAAABytg0kAAAAE0lEQVR42mOQj4j5zwAD8hEx/wEeMgOlcp3oTwAAAABJRU5ErkJggg==)
+    0 0 / 2px;
+  --shadow: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAACCAYAAABytg0kAAAAE0lEQVR42mOQFVf7zwADsuJq/wEVnwKz6A2/rgAAAABJRU5ErkJggg==)
+    0 0 / 2px;
+  --check: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAACCAYAAABytg0kAAAAFElEQVR42mP4////fwYY+P///38AR8oH+SArhu8AAAAASUVORK5CYII=)
+    0 0 / 2px;
+  --grip: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAwAAAAMCAYAAABWdVznAAAATElEQVR42pXPuREAIRADwWEzxoMMOO8yXjwKileyW8aAMHd3U/D/ZUzBwP3Q45hKMAUfG1Z427DDy4YTnhpueGh4wa3hFQOYgmMqoQKl+5ZfWykbeQAAAABJRU5ErkJggg==)
+    100% 100% / 12px no-repeat;
+  --weave: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAECAYAAACzzX7wAAAAI0lEQVR42mPMDyr4z4AHMDEwMDDwcvPiV/D562f8CtABsokA12AFXZmp9H8AAAAASUVORK5CYII=);
+  --stars: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAIAAABt+uBvAAABQ0lEQVR42u3cIY7CQBQG4IEVJAgUai+wF8BzAJLKnoQTYMHiVi0oJLJXQKAgwYHBoDDovcCyqYB22vn+I3yZ994E3rQzHIyCPE8XASBAgFoLtP4pmg7UMcWU2N/JswWg/3Tm2aOM0Ue/95kg0OFUXMNks53qQe/pQbf7Do0TZIoBAgQI0GtT/Xg1xZQYIECAAAECBEgAAQIECBAgQA3IeZ8Hvwc5QYDaDdSC3R89SIklAlRylylRoDxbLFfjaI3qX6A6nIrL8avMLpMmrcQAAQIkgAABAhSi2WBzUXSCAAECBAgQIECNSzX/O7koKrEKgC7fs+DNqigxQIAAJQ8U855C/UCR7ymE2pcXIt9TcA/SpAEBAgQotOvrH6aYEwQIUDRAvg6oSSuxpIBieJKmxJRYPEAvfIxtiikxQIAEECBAb88vZlZC4/LfAIYAAAAASUVORK5CYII=);
+  --hazard: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAYklEQVR42mP8creLARvQtJqDVZyJJNXXj6UwkaQaiw34VaNrIKgaRQMxqhEaiFQN1UC8agYGBkZZcTXiVeOMB1yqNa3mMJGkGosN+FWjayCoGkUDMaoRGohUDdVAvGoGBgYAzr4v1MT027wAAAAASUVORK5CYII=);
+  --lit-dots: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAUAAAAAgAQMAAABZ3TMHAAAABlBMVEWKYokfWFxuKn0jAAAAcUlEQVR42u2QsQ3AIAwED4mhKRksBZNEjEDpAuE0JgGFLBDhzj77ZL3TKEBujHUARaeRG9pUX5jQLf7WhWmhqF2ujAsMnABRPEKERh5hTaCUrx8rCXTCSLd4gJZt9JRS7HL54wtjPsGzc9w57hz/luMF+RvfXfErRO8AAAAASUVORK5CYII=);
+  --unlit: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAUAAAAAgAQMAAABZ3TMHAAAABlBMVEWUjYZbVmBjbiqFAAAAcUlEQVR42u2QsQ3AIAwED4mhKRksBZNEjEDpAuE0JgGFLBDhzj77ZL3TKEBujHUARaeRG9pUX5jQLf7WhWmhqF2ujAsMnABRPEKERh5hTaCUrx8rCXTCSLd4gJZt9JRS7HL54wtjPsGzc9w57hz/luMF+RvfXfErRO8AAAAASUVORK5CYII=)
+    100% 0 no-repeat;
+  --spine-dots: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAFAAQMAAADnN+xZAAAABlBMVEWKYokfWFxuKn0jAAAAuklEQVR42q3LMQ4BQRTG8e9tplBS6EXpFAoOIDFROYYoKcUxVELiABRuoRS1glYiWSo2632ZnWf3FZMvv/xHXgASFD4yAyD52D20ydTauctnsb/hzqXEzkEbEZsQ81aTMelOpPP/d7/rSOxJ7GC2O7GU2K0S2xLba3PebDtiV23lVxOAbPI2INYwW/+7MhsS61ViQqyuDTCbI9bVFrM6JboVsbbZlsTWxBZBS4i1tGUX3dVCfwu6OeLvDZtTip5rxvNEAAAAAElFTkSuQmCC);
+
+  --lit: var(--lit-dots) 100% 0 no-repeat;
+  --spine: var(--spine-dots) 0 0 no-repeat;
+
+  /* sizes: what's under a finger is bigger than what's under a pointer */
+  --bar: 26px;
+  --tap: 38px;
+  --at: default;
+  --at-hand: pointer;
+
+  /* bevels: each is an edge outside and an edge inside */
+  --raised: inset 1px 1px var(--light), inset -1px -1px var(--shade);
+  --pressed: inset 1px 1px var(--shade), inset -1px -1px var(--light);
+  --sunken: inset 1px 1px var(--ink), inset -1px -1px var(--light);
+
+  --sans: Arial, Helvetica, sans-serif;
+  --serif: "Times New Roman", Tinos, "Liberation Serif", Times, serif;
+  --ui: 14px/17px S14, var(--sans);
+  --note: 12px/15px S12, var(--sans);
+  --text: 17px/22px T17, var(--serif);
+  --small: 14px/18px T14, var(--serif);
+  --big: 25px/26px T25, var(--serif);
+  --h1: 700 25px/28px T25, var(--serif);
+  --h2: 700 20px/24px T20, var(--serif);
+  --code: 14px/17px C14, "Courier New", Courier, monospace;
+}
+
+@media (min-width: 700px) and (pointer: fine) {
+  :root {
+    --bar: 22px;
+    --tap: 26px;
+  }
+}
+
+/* One and a quarter dots to a pixel, say. Dots would come out in stripes, so mix the colors properly. */
+@media (min-resolution: 1.01dppx) and (max-resolution: 1.99dppx) {
+  :root {
+    --hatch: linear-gradient(#e6dfd0 0 0);
+    --veil: linear-gradient(#1f585c80 0 0);
+    --shadow: linear-gradient(#1d172680 0 0);
+    --lit: linear-gradient(90deg, var(--near), var(--far)) 100% 0 / 320px 100% no-repeat;
+    --unlit: linear-gradient(90deg, #5b5660, #948d86) 100% 0 / 320px 100% no-repeat;
+    --spine: linear-gradient(var(--near), var(--far)) 0 0 / 100% 320px no-repeat;
+  }
+}
+
+/* Display settings, "Smooth edges of screen fonts" */
+:root[data-smooth] {
+  --ui: 14px/17px var(--sans);
+  --note: 12px/15px var(--sans);
+  --text: 17px/24px var(--serif);
+  --small: 15px/19px var(--serif);
+  --big: 24px/27px var(--serif);
+  --h1: 700 25px/29px var(--serif);
+  --h2: 700 20px/24px var(--serif);
+  --code: 14px/18px ui-monospace, Menlo, Consolas, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  min-width: 0;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  font-synthesis: none;
+}
+.blank body {
+  visibility: hidden; /* see _includes/head.html */
+}
+body {
+  margin: 0;
+  color: var(--ink);
+  font: var(--ui);
+  -webkit-tap-highlight-color: transparent;
+}
+:root:not([data-smooth]) body {
+  -webkit-font-smoothing: none;
+  font-kerning: none;
+  font-variant-ligatures: none;
+}
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+dl,
+dd,
+figure,
+table {
+  margin: 0;
+  padding: 0;
+}
+img {
+  max-width: 100%;
+}
+[hidden] {
+  display: none !important;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+  border-radius: 0;
+}
+
+::selection {
+  color: #fff;
+  background: var(--teal);
+}
+:focus-visible {
+  outline: 1px dotted var(--ink);
+  outline-offset: 1px;
+}
+.skip {
+  position: absolute;
+  left: -99rem;
+}
+.skip:focus {
+  left: 8px;
+  top: 8px;
+  z-index: 99999;
+  background: var(--hi);
+  padding: 10px 14px;
+}
+
+/* ---- windows and buttons, wherever they are */
+.win {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  padding: 2px;
+  background: var(--face);
+  border: 1px solid;
+  border-color: var(--light) var(--ink) var(--ink) var(--light);
+  box-shadow:
+    inset 1px 1px var(--hi),
+    inset -1px -1px var(--shade);
+  outline: 0;
+}
+.win::after {
+  /* the shadow, in one-pixel dots: two strips, so it never shows through the window */
+  content: "";
+  position: absolute;
+  inset: 5px -5px -5px 5px;
+  pointer-events: none;
+  background: var(--shadow);
+  image-rendering: pixelated;
+  clip-path: polygon(
+    calc(100% - 4px) 0,
+    100% 0,
+    100% 100%,
+    0 100%,
+    0 calc(100% - 4px),
+    calc(100% - 4px) calc(100% - 4px)
+  );
+}
+.bar {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  height: var(--bar);
+  padding: 0 2px 0 4px;
+  color: #fff;
+  background: var(--lit) var(--near);
+  image-rendering: pixelated;
+}
+.off > .bar {
+  color: #d6d0c2;
+  background: var(--unlit) #5b5660;
+}
+.bar img {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  image-rendering: pixelated;
+}
+.bar :is(h1, h2, .h1) {
+  flex: 1;
+  font: var(--ui);
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cap,
+.btn {
+  color: var(--ink);
+  background: var(--face);
+  border: 1px solid;
+  border-color: var(--hi) var(--ink) var(--ink) var(--hi);
+  box-shadow: var(--raised);
+  text-decoration: none;
+  cursor: var(--at-hand);
+}
+.cap {
+  /* minimize, maximize, close */
+  position: relative;
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: calc(var(--bar) - 4px);
+  height: calc(var(--bar) - 6px);
+  padding: 0;
+  font: 14px/16px S14;
+}
+.cap + .cap {
+  margin-left: -5px;
+}
+.cap + .x {
+  margin-left: -3px;
+}
+.cap::after {
+  content: "";
+  position: absolute;
+  inset: -8px 0 -10px;
+} /* a finger is bigger than a pointer */
+.x::after {
+  inset: -8px -8px -10px 0;
+}
+.btn {
+  --across: 14px; /* to change the space inside a button, change these, and it'll be the same size pressed as not */
+  --down: 2px;
+  --odd: 0px; /* see square() in dom.js */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--tap);
+  padding: var(--down) calc(var(--across) + var(--odd)) calc(var(--down) + 1px) var(--across);
+  font: var(--ui);
+}
+:is(.cap, .btn, .filter button):active:not([disabled]) {
+  border-color: var(--ink) var(--hi) var(--hi) var(--ink);
+  box-shadow: var(--pressed);
+}
+.cap:active:not([disabled]) {
+  padding: 1px 0 0 1px;
+}
+.btn:active:not([disabled]) {
+  padding: calc(var(--down) + 1px) calc(var(--across) - 1px + var(--odd)) var(--down) calc(var(--across) + 1px);
+}
+.btn:focus-visible {
+  outline-offset: -5px;
+}
+[disabled],
+[aria-disabled="true"] {
+  color: var(--shade);
+  text-shadow: 1px 1px var(--hi);
+  cursor: var(--at);
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 14px;
+}
+.link {
+  padding: 2px 0;
+  background: none;
+  border: 0;
+  color: var(--link);
+  font: var(--text);
+  text-align: left;
+  text-decoration: underline;
+  cursor: var(--at-hand);
+}
+
+.status {
+  flex: none;
+  display: flex;
+  gap: 2px;
+  padding-top: 2px;
+  font: var(--ui);
+  white-space: nowrap;
+}
+.status > * {
+  flex: none;
+  padding: 1px 6px 2px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  border: 1px solid;
+  border-color: var(--shade) var(--hi) var(--hi) var(--shade);
+}
+.status > :first-child {
+  flex: 1 1 0;
+}
+.status a {
+  color: var(--link);
+}
+
+/* somewhere to type */
+input:is([type="text"], [type="search"]),
+select,
+.field {
+  width: 100%;
+  height: calc(var(--tap) + 2px);
+  padding: 0 7px;
+  background: var(--page);
+  border: 1px solid;
+  border-color: var(--shade) var(--hi) var(--hi) var(--shade);
+  box-shadow: var(--sunken);
+  font:
+    17px/20px S17,
+    var(--sans);
+  -webkit-appearance: none;
+  appearance: none;
+}
+input::placeholder {
+  color: #77706a;
+  opacity: 1;
+}
+input:focus-visible {
+  outline: 0;
+}
+.pick {
+  position: relative;
+  display: block;
+}
+.pick select {
+  padding-right: 26px;
+  font: var(--ui);
+}
+@media (pointer: coarse) {
+  .pick select {
+    font:
+      17px/20px S17,
+      var(--sans);
+  }
+} /* smaller, and an iPhone zooms in on it */
+.pick::after {
+  content: "\E005";
+  position: absolute;
+  right: 2px;
+  bottom: 2px;
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: calc(var(--tap) - 2px);
+  background: var(--face);
+  border: 1px solid;
+  border-color: var(--light) var(--ink) var(--ink) var(--light);
+  box-shadow:
+    inset 1px 1px var(--hi),
+    inset -1px -1px var(--shade);
+  font: 14px/16px S14;
+  pointer-events: none;
+}
+
+/* ---- documents: the old web, on better paper */
+.doc .body {
+  font: var(--text);
+  background: var(--page);
+}
+.doc :is(h2, h3, h4) {
+  text-wrap: balance;
+}
+.doc .wrap {
+  max-width: 44rem;
+  margin: 0 auto;
+}
+.doc h2 {
+  font: var(--h1);
+}
+.doc h3 {
+  font: var(--text);
+  font-weight: 700;
+}
+.doc p + p {
+  margin-top: 10px;
+}
+.doc :is(sub, sup) {
+  font:
+    14px/0 T14,
+    var(--serif);
+  font-weight: inherit;
+}
+.doc :is(.meta, time, .when, .org, .tag) {
+  color: var(--gray);
+}
+.gap {
+  word-spacing: 8px; /* wider than a space, but a space all the same, so there's nothing left of it at the start of a line */
+}
+.doc .intro {
+  margin-bottom: 14px;
+}
+.doc a,
+.home a:not(.icon),
+.say a,
+.slip a,
+.board a {
+  color: var(--link);
+}
+.doc a:visited,
+.slip a:visited {
+  color: var(--been);
+}
+.win a:is(.btn, .cap),
+.win a:is(.btn, .cap):visited {
+  color: var(--ink);
+}
+.doc .year,
+.cv section,
+.doc .work,
+.along {
+  /* what <hr> looked like before anybody restyled it */
+  margin-top: 18px;
+  padding-top: 13px;
+  border-top: 1px solid var(--shade);
+  box-shadow: inset 0 1px #ddd6c6;
+}
+.doc .year:first-of-type {
+  margin-top: 4px;
+}
+.doc .year :is(ol, ul),
+.doc .refs,
+.doc .dated {
+  list-style: none;
+}
+.doc .year li {
+  margin-top: 14px;
+}
+.doc .year li p {
+  margin-top: 0;
+}
+.doc ol.refs {
+  list-style: decimal;
+  padding-left: 32px;
+}
+.doc .refs li,
+.doc .dated li {
+  margin-top: 8px;
+}
+
+.filter label {
+  position: absolute;
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.filter > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 8px 0 10px;
+}
+.filter button {
+  padding: 2px 9px 3px;
+  min-height: calc(var(--tap) - 4px);
+  font: var(--ui);
+  background: var(--face);
+  border: 1px solid;
+  border-color: var(--hi) var(--ink) var(--ink) var(--hi);
+  box-shadow: var(--raised);
+  cursor: var(--at-hand);
+}
+.filter button[aria-pressed="true"] {
+  background: var(--hatch);
+  image-rendering: pixelated;
+  border-color: var(--ink) var(--hi) var(--hi) var(--ink);
+  box-shadow: var(--pressed);
+}
+.filter button:is(:active, [aria-pressed="true"]) {
+  padding: 3px 8px 2px 10px;
+}
+.filter .count {
+  color: var(--gray);
+}
+
+.sums {
+  width: 100%;
+  margin: 12px 0;
+  border-collapse: collapse;
+}
+.sums caption {
+  padding-bottom: 5px;
+  font-weight: 700;
+  text-align: left;
+}
+.sums :is(th, td) {
+  padding: 3px 8px 4px;
+  border: 1px solid #b9b19f;
+  font-weight: 400;
+  text-align: left;
+}
+.sums th {
+  background: #efe9da;
+}
+.sums td + td,
+.sums th + th {
+  text-align: right;
+}
+
+.archive li {
+  display: grid;
+  gap: 0 18px;
+}
+.archive li span {
+  display: flex;
+  gap: 10px;
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+}
+.doc .archive .year li {
+  margin-top: 9px;
+}
+
+.cv .letterhead {
+  display: none;
+}
+.cv .screen {
+  margin-bottom: 4px;
+}
+.cv section > div {
+  margin-top: 5px;
+}
+.cv .entry {
+  margin-bottom: 14px;
+}
+.cv .entry p {
+  margin-top: 1px;
+}
+.cv .dated li {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+}
+
+.about img.face {
+  float: right;
+  margin: 3px 0 8px 14px;
+  border: 1px solid;
+  border-color: var(--shade) var(--hi) var(--hi) var(--shade);
+  box-shadow: 0 0 0 1px var(--ink);
+  image-rendering: pixelated;
+}
+.about ul {
+  list-style: none;
+}
+.about li {
+  margin-top: 9px;
+}
+.about li p {
+  color: var(--gray);
+}
+.about h2 {
+  margin-bottom: 4px;
+}
+.nohall .needs-3d {
+  display: none;
+}
+.doc .links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin-top: 14px;
+}
+
+/* Pixel pointers. The sharper copies are for sharper screens. */
+@media (hover: hover) and (pointer: fine) {
+  :root {
+    --at: url(../img/ui/at-arrow.png) 0 0, default;
+    --at-hand: url(../img/ui/at-hand.png) 5 0, pointer;
+  }
+  @supports (cursor: image-set(url(x.png) 1x) 0 0, default) {
+    :root {
+      --at:
+        image-set(url(../img/ui/at-arrow.png) 1x, url(../img/ui/at-arrow-2.png) 2x, url(../img/ui/at-arrow-3.png) 3x) 0
+          0,
+        default;
+      --at-hand:
+        image-set(url(../img/ui/at-hand.png) 1x, url(../img/ui/at-hand-2.png) 2x, url(../img/ui/at-hand-3.png) 3x) 5 0,
+        pointer;
+    }
+  }
+  body {
+    cursor: var(--at);
+  }
+  a,
+  button,
+  label,
+  summary {
+    cursor: var(--at-hand);
+  }
+}

@@ -1,0 +1,12 @@
+<div class="wrap talks">
+<p class="intro">Slides from talks and lectures, newest first.</p>
+{%- assign year = 0 -%}
+{%- for t in site.data.talks -%}{%- if t.kind != "poster" -%}
+  {%- if t.year != year -%}{%- if year != 0 -%}</ul></section>{%- endif -%}{%- assign year = t.year %}
+  <section class="year"><h2>{{ t.year }}</h2><ul>
+  {%- endif %}
+    <li><h3>{% if t.pdf %}<a href="{{ t.pdf | relative_url }}">{{ t.title }}</a>{% elsif t.url %}<a href="{{ t.url }}">{{ t.title }}</a>{% else %}{{ t.title }}{% endif %}</h3>
+      <p class="meta">{{ t.event }}, {{ t.place }}{% if t.pdf %}<span class="gap"> </span><span class="tag">Slides, PDF</span>{% elsif t.url %}<span class="gap"> </span><span class="tag">Paper</span>{% endif %}</p></li>
+{%- endif -%}{%- endfor -%}
+  </ul></section>
+</div>

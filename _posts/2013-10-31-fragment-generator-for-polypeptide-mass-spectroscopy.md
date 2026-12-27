@@ -3,7 +3,7 @@ layout: post
 title: Fragment generator for polypeptide mass-spectroscopy 
 ---
 
-[![Cobalt(II) Interface with ETR Important Residues]({{ site.baseurl }}/assets/cobaltii-interface-with-etr-important-residues.png?w=300)](http://joshuagoings.files.wordpress.com/2013/10/cobaltii-interface-with-etr-important-residues.png)
+[![Cobalt(II) Interface with ETR Important Residues]({{ site.baseurl }}/assets/cobaltii-interface-with-etr-important-residues.png?w=300){: width="300" height="203"}](http://joshuagoings.files.wordpress.com/2013/10/cobaltii-interface-with-etr-important-residues.png)
 
 I have a friend here at the UW that is using mass spectroscopy to identify proteins. Proteins, also called polypeptides, are made up of building blocks called amino acids/peptides. Because polypeptides fragment differently, they can use the fragmentation patterns to determine what an unknown protein is. Kind of a cool idea, I think. The hope is to be able to use it for blood work analysis in medical settings, though I am sure there are plenty of other applications. In fact, C&EN just ran an article this past week on how mass spec was really getting used in biology. You can read it [here](http://cen.acs.org/articles/91/i42/Mass-Specs-Century-Change.html) (sorry, it's behind a paywall...).
 

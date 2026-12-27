@@ -1,0 +1,7 @@
+{%- comment -%} Long lists stop at ten names; if Josh comes later, he is still shown. {%- endcomment -%}
+{%- assign a = include.p.authors -%}{%- assign n = a | size -%}{%- assign seen = false -%}
+{%- if n > 12 -%}{%- assign stop = 10 -%}{%- else -%}{%- assign stop = n -%}{%- endif -%}
+{%- for x in a limit: stop -%}
+  {%- if x contains "Goings" -%}{%- assign seen = true -%}<b>{{ x | replace: " ", "&nbsp;" }}</b>{%- else -%}{{ x | replace: ". ", ".&nbsp;" }}{%- endif -%}{%- unless forloop.last -%}, {% endunless -%}
+{%- endfor -%}
+{%- if n > stop -%}{%- unless seen -%}, … <b>J. Goings</b>{%- endunless -%}, et&nbsp;al.{%- endif -%}

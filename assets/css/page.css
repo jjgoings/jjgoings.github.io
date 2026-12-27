@@ -1,0 +1,309 @@
+/* The ordinary pages: the same windows, standing still, for reading, printing and linking to.
+   Type, colors, buttons and documents are in type.css. */
+
+@font-face {
+  font-family: "Plex Print";
+  src: url(../fonts/plex-print-400-normal.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Plex Print";
+  font-weight: 600;
+  src: url(../fonts/plex-print-600-normal.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Plex Print";
+  font-style: italic;
+  src: url(../fonts/plex-print-400-italic.woff2) format("woff2");
+}
+
+html {
+  background: #775876;
+}
+body.page {
+  min-height: 100vh;
+  padding: 6px 9px 14px 6px;
+  background: #775876 var(--weave);
+  image-rendering: pixelated;
+}
+.page .win {
+  position: relative;
+  max-width: 780px;
+  margin: 0 auto 11px;
+}
+
+.top {
+  padding: 5px;
+}
+.top .me {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--ink);
+  font:
+    700 17px/20px S17,
+    var(--sans);
+  text-decoration: none;
+}
+.top .me img {
+  width: 26px;
+  height: 32px;
+  border: 1px solid;
+  border-color: var(--shade) var(--hi) var(--hi) var(--shade);
+  image-rendering: pixelated;
+}
+.top nav {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(5, round(down, (100% - 12px) / 5, 1px));
+  justify-content: space-between;
+  margin-top: 6px;
+}
+.top .btn {
+  --across: 4px;
+}
+.top .btn[aria-current] {
+  background: var(--hatch);
+  image-rendering: pixelated;
+  border-color: var(--ink) var(--hi) var(--hi) var(--ink);
+  box-shadow: var(--pressed);
+}
+
+.page .bar .cap {
+  text-decoration: none;
+}
+.page .body {
+  margin-top: 2px;
+  padding: 16px 14px 28px;
+  border: 1px solid;
+  border-color: var(--shade) var(--hi) var(--hi) var(--shade);
+  box-shadow: inset 1px 1px var(--ink);
+}
+.page .status {
+  white-space: normal;
+}
+
+.foot {
+  padding: 11px 12px 12px;
+  font: var(--text);
+}
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+  list-style: none;
+}
+.badges a {
+  /* 88 by 31, like everybody's */
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  width: 88px;
+  height: 31px;
+  padding: 0 4px;
+  color: #fff;
+  background: var(--c);
+  border: 1px solid;
+  border-color: #ffffff99 #00000088 #00000088 #ffffff99;
+  outline: 1px solid var(--ink);
+  font:
+    12px/12px S12,
+    var(--sans);
+  text-decoration: none;
+}
+.badges span {
+  white-space: nowrap;
+}
+.badges b {
+  display: block;
+}
+.badges img {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  image-rendering: pixelated;
+}
+.badges a:focus-visible {
+  outline: 2px dotted var(--ink);
+  outline-offset: 2px;
+}
+.foot .meta {
+  margin-top: 11px;
+  color: #4a4353;
+  font: var(--note);
+}
+
+.lost {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+.lost img {
+  flex: none;
+  width: 32px;
+  height: 32px;
+  image-rendering: pixelated;
+}
+
+@media (min-width: 700px) {
+  body.page {
+    padding: 18px 20px 30px;
+  }
+  .top {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .top nav {
+    display: flex;
+    gap: 3px;
+    margin: 0;
+  }
+  .top .btn {
+    --across: 13px;
+  }
+  .page .body {
+    padding: 26px 36px 40px;
+  }
+}
+
+/* cv, on paper: this is what assets/CV.pdf is printed from */
+@page {
+  size: letter;
+  margin: 0.8in 0.85in 0.75in;
+  @bottom-right {
+    content: "Joshua Goings, " counter(page) " of " counter(pages);
+    font:
+      8pt "Plex Print",
+      sans-serif;
+  }
+}
+@media print {
+  html,
+  body.page {
+    background: #fff;
+    padding: 0;
+    min-height: 0;
+  }
+  .top,
+  .foot,
+  .skip,
+  .page .bar,
+  .page .status,
+  .win::after,
+  .filter > :not(.count),
+  .cv .screen {
+    display: none !important;
+  }
+  .page .win {
+    display: block;
+    border: 0;
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+    max-width: none;
+    background: #fff;
+  }
+  .page .body {
+    background: #fff;
+    border: 0;
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+    color: #000;
+    font:
+      9.2pt/1.4 "Plex Print",
+      sans-serif;
+  }
+  .doc .wrap {
+    max-width: none;
+  }
+  .doc :is(h2, h3) {
+    font: inherit;
+    font-weight: 600;
+    break-after: avoid;
+  }
+  .doc b {
+    font-weight: 600;
+  }
+  .doc :is(sub, sup) {
+    font: inherit;
+    font-size: 0.75em;
+    line-height: 0;
+  }
+  .doc p + p {
+    margin-top: 0;
+  }
+  .doc .meta,
+  .doc .when,
+  .doc .org {
+    color: #4a4a4a;
+  }
+  .doc a,
+  .doc a:visited {
+    color: inherit;
+    text-decoration: none;
+  }
+  .cv .letterhead {
+    display: block;
+    border-bottom: 1.4pt solid #000;
+    padding-bottom: 8pt;
+    margin-bottom: 4pt;
+  }
+  .cv .name {
+    font-size: 20pt;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+  }
+  .cv section {
+    display: block;
+    border: 0;
+    box-shadow: none;
+    margin-top: 9.5pt;
+    padding: 0;
+  }
+  .cv section > div {
+    margin-top: 0;
+  }
+  .cv section > h2 {
+    font-size: 11.5pt;
+    border-bottom: 0.6pt solid #bbb;
+    padding-bottom: 2pt;
+    margin-bottom: 5pt;
+  }
+  .cv h3 {
+    font-size: 9.4pt;
+  }
+  .cv .entry {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    margin-bottom: 6pt;
+    break-inside: avoid;
+  }
+  .cv .entry > :not(h3, .when) {
+    grid-column: 1 / -1;
+  }
+  .doc .refs li,
+  .doc .dated li {
+    margin-top: 0;
+    margin-bottom: 3.2pt;
+  }
+  .doc li {
+    break-inside: avoid;
+  }
+  .doc :is(.year, .work),
+  .along {
+    border-top: 0.6pt solid #bbb;
+    box-shadow: none;
+  }
+  .cv .dated li {
+    grid-template-columns: 34pt 1fr;
+  }
+  .cv .meta {
+    font-size: inherit;
+  }
+  .doc ol.refs {
+    padding-left: 22pt;
+  }
+}

@@ -1,0 +1,6 @@
+{%- comment -%} One reference as a line of text, for the CV. {%- endcomment -%}
+{%- assign p = include.p -%}
+{%- capture au -%}{%- include authors.html p=p -%}{%- endcapture -%}{%- assign au_end = au | slice: -1, 1 -%}{%- assign t_end = p.title | slice: -1, 1 -%}
+{{ au }}{% if au_end != "." %}.{% endif %} {{ p.title | replace: "₂", "<sub>2</sub>" | replace: "⁺", "<sup>+</sup>" }}{% if t_end != "?" %}.{% endif %} {% if p.kind == "preprint" %}arXiv:{{ p.arxiv }}, {{ p.date | date: "%Y" }}.{% else %}<i>{{ p.venue }}</i> {{ p.date | date: "%Y" }}, {{ p.ref }}.{% endif %}
+{%- if p.note %} <span class="meta">{{ p.note }}.</span>{% endif -%}
+{%- if p.equal %} <span class="meta">First {% if p.equal == 2 %}two{% elsif p.equal == 3 %}three{% else %}four{% endif %} authors contributed equally.</span>{% endif -%}

@@ -13,7 +13,7 @@ RHF and UHF are actually subgroups of a large class of problems called the gener
 
 These are actually quite important for describing frustrated spin systems, like this simple triangular system
 
-[![Triangular_frustration]({{ site.baseurl }}/assets/triangular_frustration.png)](https://joshuagoings.files.wordpress.com/2014/10/triangular_frustration.png)
+[![Triangular_frustration]({{ site.baseurl }}/assets/triangular_frustration.png){: width="237" height="236"}](https://joshuagoings.files.wordpress.com/2014/10/triangular_frustration.png)
 
 The spins can't all align favorably, so we call it "spin frustrated". You can try this out on your own with, say, a triangle of hydrogens or lithiums or chromiums. UHF won't give you the lowest energy solution. It will be GHF-unstable. Only GHF can give you the lowest energy solution, since it allows the MOs to take on both "spin up" and "spin down" character.
 

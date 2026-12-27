@@ -1,0 +1,439 @@
+# Every paper, newest first. The publications page, the front page, and the CV
+# (web and PDF) all read this file, so a paper only ever has to be added here.
+#
+# .github/workflows/refresh.yml proposes changes to it every Monday.
+# topics: quantum, ml, electrons, protons, materials
+
+- title: "Quantum-enhanced machine-learned force fields: A hybrid end-to-end workflow for precursor design in semiconductor atomic layer deposition"
+  authors: [J. Provazza, P. Lyngby, A. Marefat Khah, C. Egeberg, A. Hocken, J. Goings, L. Zhao, M. Roetteler, S. Smidstrup, C. Chen]
+  venue: arXiv
+  arxiv: "2612.40116"
+  date: 2026-12-24
+  doi: 10.48550/arXiv.2612.40116
+  kind: preprint
+  topics: [quantum, ml]
+
+- title: "Toward scalable quantum-classical auxiliary-field quantum Monte Carlo: The role of trial state quality"
+  authors: [Y.-P. Lin, J. J. Goings, E. Epifanovsky, M. Roetteler, L. Zhao, A. Kovyrshin, L. Tornberg, A. Broo]
+  venue: arXiv
+  arxiv: "2612.29365"
+  date: 2026-12-17
+  doi: 10.48550/arXiv.2612.29365
+  kind: preprint
+  topics: [quantum]
+
+- title: "Accelerating quantum-classical auxiliary-field quantum Monte Carlo with shadow-trained neural quantum states"
+  authors: [J. Provazza, O. Knitter, J. Goings, E. Epifanovsky, C. Chen, M. Roetteler, L. Zhao]
+  venue: arXiv
+  arxiv: "2611.08129"
+  date: 2026-11-05
+  doi: 10.48550/arXiv.2611.08129
+  kind: preprint
+  topics: [quantum, ml]
+
+- title: "Orbital-rotation shadow tomography reduces the classical cost of quantum-classical auxiliary-field quantum Monte Carlo"
+  authors: [L. Zhao, J. Goings, E. Epifanovsky, M. Roetteler]
+  venue: arXiv
+  arxiv: "2610.03103"
+  date: 2026-10-02
+  doi: 10.48550/arXiv.2610.03103
+  kind: preprint
+  topics: [quantum]
+
+- title: "Quantum-classical auxiliary field quantum Monte Carlo with matchgate shadows on trapped ion quantum computers"
+  authors: [L. Zhao, J. J. Goings, W. Aboumrad, A. Arrasmith, L. Calderin, S. Churchill, D. Gabay, T. Harvey-Brown, M. Hiles, M. Kaja, M. Keesan, K. Kulesz, A. Maksymov, M. Maruo, M. Muñoz, B. Nijholt, R. Schiller, Y. de Sereville, A. Smidutz, F. Tripier, G. Yao, T. Zaveri, C. Collins, M. Roetteler, E. Epifanovsky, A. Kovyrshin, L. Tornberg, A. Broo, J. R. Hammond, Z. Chandani, P. Khalate, E. Kyoseva, Y.-T. Chen, E. M. Kessler, C. Y.-Y. Lin, G. Ramu, R. Shaffer, M. Brett, B. Huang, M. R. Hugues, T. Y. Takeshita]
+  venue: Phys. Rev. Research
+  ref: "8, 033061"
+  date: 2026-07-15
+  doi: 10.1103/n1tf-8kr7
+  kind: article
+  topics: [quantum]
+  arxiv: "2506.22408"
+
+- title: "Measuring what matters: A scalable framework for application-level quantum benchmarking"
+  authors: [W. Aboumrad, C. Girotto, J. Goings, L. Zhao, M. A. Lopez-Ruiz, D. Zhu, A. Kaushik, S. Ray, S. Sekwao, J. Iaconis, A. Arrasmith, A. Maksymov, Y. de Sereville, F. Tripier, F. McKon, C. Collins, E. Epifanovsky, M. Yamada, M. Roetteler]
+  venue: arXiv
+  arxiv: "2604.11781"
+  date: 2026-04-13
+  doi: 10.48550/arXiv.2604.11781
+  kind: preprint
+  topics: [quantum]
+
+- title: "Molecular properties in quantum-classical auxiliary-field quantum Monte Carlo: Correlated sampling with application to accurate nuclear forces"
+  authors: [J. J. Goings, K. Shin, S. Noh, W. Kyoung, D. Kim, J. Baek, M. Roetteler, E. Epifanovsky, L. Zhao]
+  venue: J. Chem. Theory Comput.
+  ref: "21, 12573–12591"
+  date: 2025-12-23
+  doi: 10.1021/acs.jctc.5c01351
+  kind: article
+  topics: [quantum]
+  arxiv: "2507.17992"
+
+- title: "Enhancing the electron pair approximation with measurements on trapped-ion quantum computers"
+  authors: [L. Zhao, Q. Wang, J. J. Goings, K. Shin, W. Kyoung, S. Noh, Y. M. Rhee, K. Kim]
+  venue: npj Quantum Inf.
+  ref: "10, 76"
+  date: 2024-08-13
+  doi: 10.1038/s41534-024-00871-4
+  kind: article
+  topics: [quantum]
+
+- title: "Quantum algorithm exploration using application-oriented performance benchmarks"
+  authors: [T. Lubinski, J. J. Goings, K. Mayer, S. Johri, N. Reddy, A. Mehta, N. Bhatia, S. Rappaport, D. Mills, C. H. Baldwin, L. Zhao, A. Barbosa, S. Maity, P. S. Mundada]
+  venue: arXiv
+  arxiv: "2402.08985"
+  date: 2024-02-14
+  doi: 10.48550/arXiv.2402.08985
+  kind: preprint
+  topics: [quantum]
+
+- title: "Pushing the limits of quantum computing for simulating PFAS chemistry"
+  authors: [E. Dimitrov, G. Sanchez-Sanz, J. Nelson, L. O'Riordan, M. Doyle, S. Courtney, V. Kannan, H. Naseri, A. G. Garcia, J. Tricker, M. Faraggi, J. Goings, L. Zhao]
+  venue: arXiv
+  arxiv: "2311.01242"
+  date: 2023-11-02
+  doi: 10.48550/arXiv.2311.01242
+  kind: preprint
+  topics: [quantum]
+
+- title: "Molecular symmetry in VQE: A dual approach for trapped-ion simulations of benzene"
+  authors: [J. Goings, L. Zhao, J. Jakowski, T. Morris, R. Pooser]
+  venue: "IEEE International Conference on Quantum Computing and Engineering (QCE)"
+  ref: "76–82"
+  date: 2023-09-17
+  doi: 10.1109/QCE57702.2023.10187
+  kind: proceedings
+  topics: [quantum]
+
+- title: "Orbital-optimized pair-correlated electron simulations on trapped-ion quantum computers"
+  authors: [L. Zhao, J. Goings, K. Shin, W. Kyoung, J. I. Fuks, J.-K. K. Rhee, Y. M. Rhee, K. Wright, J. Nguyen, J. Kim, S. Johri]
+  venue: npj Quantum Inf.
+  ref: "9, 60"
+  date: 2023-06-23
+  doi: 10.1038/s41534-023-00730-8
+  kind: article
+  topics: [quantum]
+
+- title: "Efficient quantum computation of molecular forces and other energy gradients"
+  authors: [T. E. O'Brien, M. Streif, N. C. Rubin, R. Santagati, Y. Su, W. J. Huggins, J. J. Goings, N. Moll, E. Kyoseva, M. Degroote, C. S. Tautermann, J. Lee, D. W. Berry, N. Wiebe, R. Babbush]
+  venue: Phys. Rev. Research
+  ref: "4, 043210"
+  date: 2022-12-26
+  doi: 10.1103/PhysRevResearch.4.043210
+  kind: article
+  topics: [quantum]
+
+- title: "Reliably assessing the electronic structure of cytochrome P450 on today’s classical computers and tomorrow’s quantum computers"
+  authors: [J. J. Goings, A. White, J. Lee, C. S. Tautermann, M. Degroote, C. Gidney, T. Shiozaki, R. Babbush, N. C. Rubin]
+  venue: PNAS
+  ref: "119, e2203533119"
+  date: 2022-09-20
+  doi: 10.1073/pnas.2203533119
+  kind: article
+  topics: [quantum]
+
+- title: "Exploring potential energy surfaces using reinforcement machine learning"
+  authors: [A. W. Mills, J. J. Goings, D. Beck, C. Yang, X. Li]
+  venue: J. Chem. Inf. Model.
+  ref: "62, 3169–3179"
+  date: 2022-07-11
+  doi: 10.1021/acs.jcim.2c00373
+  kind: article
+  topics: [ml]
+
+- title: "Determination of the SmO⁺ bond energy by threshold photodissociation of the cryogenically cooled ion"
+  authors: [A. Lachowicz, E. H. Perez, N. S. Shuman, S. G. Ard, A. A. Viggiano, P. B. Armentrout, J. J. Goings, P. Sharma, X. Li, M. A. Johnson]
+  venue: J. Chem. Phys.
+  ref: "155, 174303"
+  date: 2021-11-07
+  doi: 10.1063/5.0068734
+  kind: article
+  topics: [materials]
+  note: "Editors’ Pick"
+
+- title: "Reinforcement learning configuration interaction"
+  authors: [J. J. Goings, H. Hu, C. Yang, X. Li]
+  venue: J. Chem. Theory Comput.
+  ref: "17, 5482–5491"
+  date: 2021-09-14
+  doi: 10.1021/acs.jctc.1c00010
+  kind: article
+  topics: [ml]
+  code: "https://github.com/jjgoings/rlci"
+
+- title: "Role of intact hydrogen-bond networks in multiproton-coupled electron transfer"
+  authors: [W. D. Guerra, E. Odella, M. Secor, J. J. Goings, M. N. Urrutia, B. L. Wadsworth, M. Gervaldo, L. E. Sereno, T. A. Moore, G. F. Moore, S. Hammes-Schiffer, A. L. Moore]
+  venue: J. Am. Chem. Soc.
+  ref: "142, 21842–21851"
+  date: 2020-12-30
+  doi: 10.1021/jacs.0c10474
+  kind: article
+  topics: [protons]
+
+- title: "Formation of an unusual glutamine tautomer in a blue light using flavin photocycle characterizes the light-adapted state"
+  authors: [J. J. Goings, P. Li, Q. Zhu, S. Hammes-Schiffer]
+  venue: PNAS
+  ref: "117, 26626–26632"
+  date: 2020-10-27
+  doi: 10.1073/pnas.2016719117
+  kind: article
+  topics: [protons]
+
+- title: "Nonequilibrium dynamics of proton-coupled electron transfer in proton wires: Concerted but asynchronous mechanisms"
+  authors: [J. J. Goings, S. Hammes-Schiffer]
+  venue: ACS Cent. Sci.
+  ref: "6, 1594–1601"
+  date: 2020-09-23
+  doi: 10.1021/acscentsci.0c00756
+  kind: article
+  topics: [protons, ml]
+  code: "https://github.com/jjgoings/chem_interp"
+
+- title: "Proton-coupled electron transfer across benzimidazole bridges in bioinspired proton wires"
+  authors: [E. Odella, S. J. Mora, B. L. Wadsworth, J. J. Goings, M. A. Gervaldo, L. E. Sereno, T. L. Groy, D. Gust, T. A. Moore, G. F. Moore, S. Hammes-Schiffer, A. L. Moore]
+  venue: Chem. Sci.
+  ref: "11, 3820–3828"
+  date: 2020-03-20
+  doi: 10.1039/C9SC06010C
+  kind: article
+  topics: [protons]
+  equal: 4  # the first 4 authors contributed equally
+
+- title: "The Chronus Quantum software package"
+  authors: [D. B. Williams-Young, A. Petrone, S. Sun, T. F. Stetina, P. Lestrange, C. E. Hoyer, D. R. Nascimento, L. Koulias, A. Wildman, J. Kasper, J. J. Goings, F. Ding, A. E. DePrince III, E. F. Valeev, X. Li]
+  venue: WIREs Comput. Mol. Sci.
+  ref: "10, e1436"
+  date: 2020-03-01
+  doi: 10.1002/wcms.1436
+  kind: article
+  topics: [electrons]
+
+- title: "Early photocycle of Slr1694 blue-light using flavin photoreceptor unraveled through adiabatic excited-state quantum mechanical/molecular mechanical dynamics"
+  authors: [J. J. Goings, S. Hammes-Schiffer]
+  venue: J. Am. Chem. Soc.
+  ref: "141, 20470–20479"
+  date: 2019-12-26
+  doi: 10.1021/jacs.9b11196
+  kind: article
+  topics: [protons]
+
+- title: "Proton-coupled electron transfer drives long-range proton translocation in bioinspired systems"
+  authors: [E. Odella, B. L. Wadsworth, S. J. Mora, J. J. Goings, M. T. Huynh, D. Gust, T. A. Moore, G. F. Moore, S. Hammes-Schiffer, A. L. Moore]
+  venue: J. Am. Chem. Soc.
+  ref: "141, 14057–14061"
+  date: 2019-09-11
+  doi: 10.1021/jacs.9b06978
+  kind: article
+  topics: [protons]
+  equal: 4  # the first 4 authors contributed equally
+
+- title: "Electron-coupled double proton transfer in the Slr1694 BLUF photoreceptor: A multireference electronic structure study"
+  authors: [E. R. Sayfutyarova, J. J. Goings, S. Hammes-Schiffer]
+  venue: J. Phys. Chem. B
+  ref: "123, 439–447"
+  date: 2019-01-17
+  doi: 10.1021/acs.jpcb.8b10973
+  kind: article
+  topics: [protons]
+
+- title: "Controlling proton-coupled electron transfer in bioinspired artificial photosynthetic relays"
+  authors: [E. Odella, S. J. Mora, B. L. Wadsworth, M. T. Huynh, J. J. Goings, P. A. Liddell, T. L. Groy, M. Gervaldo, L. E. Sereno, D. Gust, T. A. Moore, G. F. Moore, S. Hammes-Schiffer, A. L. Moore]
+  venue: J. Am. Chem. Soc.
+  ref: "140, 15450–15460"
+  date: 2018-11-14
+  doi: 10.1021/jacs.8b09724
+  kind: article
+  topics: [protons]
+
+- title: "Propensity for proton relay and electrostatic impact of protein reorganization in Slr1694 BLUF photoreceptor"
+  authors: [J. J. Goings, C. R. Reinhardt, S. Hammes-Schiffer]
+  venue: J. Am. Chem. Soc.
+  ref: "140, 15241–15251"
+  date: 2018-11-14
+  doi: 10.1021/jacs.8b07456
+  kind: article
+  topics: [protons]
+
+- title: "Orientation-dependent imaging of electronically excited quantum dots"
+  authors: [D. Nguyen, J. J. Goings, H. A. Nguyen, J. Lyding, X. Li, M. Gruebele]
+  venue: J. Chem. Phys.
+  ref: "148, 064701"
+  date: 2018-02-14
+  doi: 10.1063/1.5012784
+  kind: article
+  topics: [materials]
+  note: "Editors’ Choice and cover article"
+  press: "https://publishing.aip.org/publications/latest-content/first-3-d-imaging-of-excited-quantum-dots/"
+
+- title: "Current development of noncollinear electronic structure theory"
+  authors: [J. J. Goings, F. Egidi, X. Li]
+  venue: Int. J. Quantum Chem.
+  ref: "118, e25398"
+  date: 2018-01-05
+  doi: 10.1002/qua.25398
+  kind: article
+  topics: [electrons]
+
+- title: "Real-time time-dependent electronic structure theory"
+  authors: [J. J. Goings, P. J. Lestrange, X. Li]
+  venue: WIREs Comput. Mol. Sci.
+  ref: "8, e1341"
+  date: 2018-01-01
+  doi: 10.1002/wcms.1341
+  kind: article
+  topics: [electrons]
+  pdf: "/assets/real-time-electronic-structure.pdf"
+
+- title: "Two-component noncollinear time-dependent spin density functional theory for excited state calculations"
+  authors: [F. Egidi, S. Sun, J. J. Goings, G. Scalmani, M. J. Frisch, X. Li]
+  venue: J. Chem. Theory Comput.
+  ref: "13, 2591–2603"
+  date: 2017-06-13
+  doi: 10.1021/acs.jctc.7b00104
+  kind: article
+  topics: [electrons]
+
+- title: "Can quantized vibrational effects be obtained from Ehrenfest mixed quantum-classical dynamics?"
+  authors: [J. J. Goings, D. B. Lingerfelt, X. Li]
+  venue: J. Phys. Chem. Lett.
+  ref: "7, 5193–5197"
+  date: 2016-12-15
+  doi: 10.1021/acs.jpclett.6b02424
+  kind: article
+  topics: [electrons]
+
+- title: "Accelerating real-time time-dependent density functional theory with a nonrecursive Chebyshev expansion of the quantum propagator"
+  authors: [D. Williams-Young, J. J. Goings, X. Li]
+  venue: J. Chem. Theory Comput.
+  ref: "12, 5333–5338"
+  date: 2016-11-08
+  doi: 10.1021/acs.jctc.6b00693
+  kind: article
+  topics: [electrons]
+
+- title: "Quantum confinement effects on optical transitions in nanodiamonds containing nitrogen vacancies"
+  authors: [A. Petrone, J. J. Goings, X. Li]
+  venue: Phys. Rev. B
+  ref: "94, 165402"
+  date: 2016-10-03
+  doi: 10.1103/PhysRevB.94.165402
+  kind: article
+  topics: [materials]
+
+- title: "Real time propagation of the exact two component time-dependent density functional theory"
+  authors: [J. J. Goings, J. M. Kasper, F. Egidi, S. Sun, X. Li]
+  venue: J. Chem. Phys.
+  ref: "145, 104107"
+  date: 2016-09-14
+  doi: 10.1063/1.4962422
+  kind: article
+  topics: [electrons]
+
+- title: "Direct atomic-orbital-based relativistic two-component linear response method for calculating excited-state fine structures"
+  authors: [F. Egidi, J. J. Goings, M. J. Frisch, X. Li]
+  venue: J. Chem. Theory Comput.
+  ref: "12, 3711–3718"
+  date: 2016-08-09
+  doi: 10.1021/acs.jctc.6b00474
+  kind: article
+  topics: [electrons]
+
+- title: "An atomic orbital based real-time time-dependent density functional theory for computing electronic circular dichroism band spectra"
+  authors: [J. J. Goings, X. Li]
+  venue: J. Chem. Phys.
+  ref: "144, 234102"
+  date: 2016-06-21
+  doi: 10.1063/1.4953668
+  kind: article
+  topics: [electrons]
+
+- title: "Imaging excited orbitals of quantum dots: Experiment and electronic structure theory"
+  authors: [L. Nienhaus, J. J. Goings, D. Nguyen, S. Wieghold, J. W. Lyding, X. Li, M. Gruebele]
+  venue: J. Am. Chem. Soc.
+  ref: "137, 14743–14750"
+  date: 2015-11-25
+  doi: 10.1021/jacs.5b09272
+  kind: article
+  topics: [materials]
+  equal: 2  # the first 2 authors contributed equally
+
+- title: "Approximate singly excited states from a two-component Hartree-Fock reference"
+  authors: [J. J. Goings, F. Ding, E. R. Davidson, X. Li]
+  venue: J. Chem. Phys.
+  ref: "143, 144106"
+  date: 2015-10-14
+  doi: 10.1063/1.4932540
+  kind: article
+  topics: [electrons]
+
+- title: "Ab initio two-component Ehrenfest dynamics"
+  authors: [F. Ding, J. J. Goings, H. Liu, D. B. Lingerfelt, X. Li]
+  venue: J. Chem. Phys.
+  ref: "143, 114105"
+  date: 2015-09-21
+  doi: 10.1063/1.4930985
+  kind: article
+  topics: [electrons]
+
+- title: "Energy-specific equation-of-motion coupled-cluster methods for high-energy excited states: Application to K-edge X-ray absorption spectroscopy"
+  authors: [B. Peng, P. J. Lestrange, J. J. Goings, M. Caricato, X. Li]
+  venue: J. Chem. Theory Comput.
+  ref: "11, 4146–4153"
+  date: 2015-09-08
+  doi: 10.1021/acs.jctc.5b00459
+  kind: article
+  topics: [electrons]
+
+- title: "Stability of the complex generalized Hartree-Fock equations"
+  authors: [J. J. Goings, F. Ding, M. J. Frisch, X. Li]
+  venue: J. Chem. Phys.
+  ref: "142, 154109"
+  date: 2015-04-21
+  doi: 10.1063/1.4918561
+  kind: article
+  topics: [electrons]
+
+- title: "Ab initio non-relativistic spin dynamics"
+  authors: [F. Ding, J. J. Goings, M. J. Frisch, X. Li]
+  venue: J. Chem. Phys.
+  ref: "141, 214111"
+  date: 2014-12-07
+  doi: 10.1063/1.4902884
+  kind: article
+  topics: [electrons]
+
+- title: "Theoretical characterization of conduction-band electrons in photodoped and aluminum-doped zinc oxide (AZO) quantum dots"
+  authors: [J. J. Goings, A. M. Schimpf, J. W. May, R. W. Johns, D. R. Gamelin, X. Li]
+  venue: J. Phys. Chem. C
+  ref: "118, 26584–26590"
+  date: 2014-11-20
+  doi: 10.1021/jp5090229
+  kind: article
+  topics: [materials]
+
+- title: "Assessment of low-scaling approximations to the equation of motion coupled-cluster singles and doubles equations"
+  authors: [J. J. Goings, M. Caricato, M. J. Frisch, X. Li]
+  venue: J. Chem. Phys.
+  ref: "141, 164116"
+  date: 2014-10-28
+  doi: 10.1063/1.4898709
+  kind: article
+  topics: [electrons]
+
+- title: "Sorption of H₂ to open metal sites in a metal-organic framework: A symmetry-adapted perturbation theory analysis"
+  authors: [J. J. Goings, S. M. Ohlsen, K. M. Blaisdell, D. P. Schofield]
+  venue: J. Phys. Chem. A
+  ref: "118, 7411–7417"
+  date: 2014-09-04
+  doi: 10.1021/jp412779q
+  kind: article
+  topics: [materials]
+
+- title: "Self-consistent field using direct inversion in iterative subspace method and quasi-Newton vectors"
+  authors: [J. J. Goings, F. Ding, X. Li]
+  venue: Adv. Quantum Chem.
+  ref: "68, 77–86"
+  date: 2014-01-01
+  doi: 10.1016/B978-0-12-800536-1.00004-6
+  kind: chapter
+  topics: [electrons]

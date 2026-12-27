@@ -40,3 +40,8 @@ validation-report.json
 # Folders to ignore
 node_modules
 bower_components
+
+# Printed from /cv/ at build time by scripts/print_cv.sh
+assets/CV.pdf
+
+__pycache__

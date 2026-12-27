@@ -1,0 +1,11 @@
+{%- assign here = page.app -%}
+<header class="win top">
+  <a class="me" href="{{ '/' | relative_url }}"><img src="{{ '/assets/img/badge.png' | relative_url }}" width="28" height="35" alt=""><span>Joshua Goings</span></a>
+  <nav aria-label="Main">
+    <a class="btn" href="{{ '/publications/' | relative_url }}"{% if here == "papers" %} aria-current="page"{% endif %}>Papers</a>
+    <a class="btn" href="{{ '/cv/' | relative_url }}"{% if here == "cv" %} aria-current="page"{% endif %}>CV</a>
+    <a class="btn" href="{{ '/about/' | relative_url }}"{% if here == "about" %} aria-current="page"{% endif %}>About</a>
+    <a class="btn" href="{{ '/presentations/' | relative_url }}"{% if here == "talks" %} aria-current="page"{% endif %}>Talks</a>
+    <a class="btn" href="{{ '/archive/' | relative_url }}"{% if here == "archive" or page.layout == "post" %} aria-current="page"{% endif %}>Archive</a>
+  </nav>
+</header>

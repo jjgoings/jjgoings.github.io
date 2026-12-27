@@ -1,0 +1,15 @@
+{%- assign p = include.p -%}
+{%- assign gap = '<span class="gap"> </span>' -%}
+{%- assign url = p.doi | prepend: "https://doi.org/" -%}{%- if p.kind == "preprint" -%}{%- assign url = p.arxiv | prepend: "https://arxiv.org/abs/" -%}{%- endif -%}
+<li value="{{ include.n }}" data-topics="{{ p.topics | join: ' ' }}">
+  <h3><a href="{{ url }}">{{ p.title | replace: "₂", "<sub>2</sub>" | replace: "⁺", "<sup>+</sup>" }}</a></h3>
+  <p>{% include authors.html p=p %}</p>
+  <p class="meta">{% if p.kind == "preprint" %}Preprint, arXiv:{{ p.arxiv }} ({{ p.date | date: "%B %Y" }}){% else %}<i>{{ p.venue }}</i> {{ p.date | date: "%Y" }}, {{ p.ref }}{% endif %}
+    {%- if p.kind != "preprint" and p.arxiv %}{{ gap }}<a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv</a>{% endif -%}
+    {%- if p.pdf %}{{ gap }}<a href="{{ p.pdf | relative_url }}">PDF</a>{% endif -%}
+    {%- if p.code %}{{ gap }}<a href="{{ p.code }}">Code</a>{% endif -%}
+    {%- if p.press %}{{ gap }}<a href="{{ p.press }}">Press</a>{% endif -%}
+    {%- if p.note %}{{ gap }}<span class="tag">{{ p.note }}</span>{% endif -%}
+    {%- if p.equal %}{{ gap }}<span class="tag">First {% if p.equal == 2 %}two{% elsif p.equal == 3 %}three{% else %}four{% endif %} authors contributed equally</span>{% endif -%}
+  </p>
+</li>

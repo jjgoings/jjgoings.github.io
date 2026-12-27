@@ -1,39 +1,28 @@
-# Permalinks
-#
-# Use of `relative_permalinks` ensures post links from the index work properly.
-permalink:           pretty
+title:        Joshua Goings
+description:  Quantum chemist and Staff Scientist at IonQ, working on quantum algorithms for simulating molecules. Papers, code, and notes on electronic structure theory.
+url:          https://joshuagoings.com
+baseurl:      ""
+lang:         en_US
+timezone:     America/Los_Angeles
+author:
+  name:       Joshua Goings
+logo:         /assets/img/icon-512.png
 
-# Setup
-title:               Joshua Goings 
-#tagline:             ''
-#description:         ''
-url:                 https://joshuagoings.com
-baseurl:             ''
-paginate:            5
-paginate_path:       "/blog/page:num"
-markdown:            kramdown 
+permalink:    pretty
+markdown:     kramdown
 kramdown:
   parse_block_html: true
-highlighter:         rouge
-
-# Add pages here to add to header
-pages_list:       
-  Blog: '/blog'
-#  Resume: '/assets/resume.pdf'
-#  CV: '/assets/CV.pdf'
-  Publications: '/publications'
-#  Archive: '/archive'
-
-# About/contact
-#author:
-#  name:              Joshua Goings
-#  url:               https://joshuagoings.com
-#  email:             
-
-# Custom vars
-#version:             1.0.0
+highlighter:  rouge
 
 plugins:
   - jekyll-seo-tag
-  - jekyll-paginate
-  - jemoji
+  - jekyll-redirect-from
+  - jekyll-sitemap
+
+defaults:
+  - scope: {path: ""}
+    values: {image: {path: /assets/img/og.png, width: 1200, height: 630, alt: "An old computer desktop in front of an empty office hallway. A window says: Joshua Goings. I’m trying to get useful chemistry out of quantum computers."}}
+  - scope: {path: "", type: posts}
+    values: {layout: post}
+
+exclude: [scripts, tests, package.json, Gemfile, Gemfile.lock, vendor]

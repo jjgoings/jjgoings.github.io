@@ -1,0 +1,58 @@
+{%- assign me = site.data.profile -%}{%- assign cv = site.data.cv -%}{%- assign pubs = site.data.publications -%}{%- assign total = pubs | size -%}
+<div class="wrap cv">
+  <header class="letterhead">
+    <p class="name">{{ me.name }}, Ph.D.</p>
+    <p>{{ site.url | remove: "https://" }}, {{ me.links.linkedin | remove: "https://www." }}, {{ me.links.github | remove: "https://" }}, ORCID {{ me.links.orcid | remove: "https://orcid.org/" }}</p>
+  </header>
+  <p class="screen"><a class="btn" href="{{ '/assets/CV.pdf' | relative_url }}">Download the PDF</a></p>
+
+  <section><h2>Summary</h2><div>
+    <p>Quantum chemist working on quantum algorithms for simulating molecules, currently {{ me.role }} at {{ me.org }}. Background in electronic structure theory, machine learning, and scientific software, with {{ total }} papers and preprints and code in Gaussian, Q-Chem, and Chronus Quantum.</p>
+  </div></section>
+
+  <section><h2>Experience</h2><div>
+  {% for x in cv.experience %}<div class="entry">
+    <h3>{{ x.role }}</h3>{% if x.dates %}<p class="when">{{ x.dates }}</p>{% endif %}
+    <p class="org">{{ x.org }}{% if x.with %}, with {{ x.with }}{% endif %}</p>
+    {% if x.text %}<p>{{ x.text }}</p>{% endif %}{% if x.note %}<p class="meta">{{ x.note }}</p>{% endif %}
+  </div>{% endfor %}
+  </div></section>
+
+  <section><h2>Selected publications</h2><div>
+    <ul class="refs">
+    {% for f in me.featured %}{% for x in f.papers %}{% include find.html doi=x.doi %}{% if p.authors[0] contains "Goings" %}
+      <li>{% include ref.html p=p %}</li>
+    {% endif %}{% endfor %}{% endfor %}
+    </ul>
+  </div></section>
+
+  <section><h2>Software</h2><div>
+    <ul class="refs"><li><b>Contributor:</b> Gaussian 16 (listed author), Q-Chem, Chronus Quantum.</li>{% for x in me.software.own %}<li><b>{{ x.name }}.</b> {{ x.cv | default: x.text }}</li>{% endfor %}</ul>
+  </div></section>
+
+  <section><h2>Education</h2><div>
+  {% for x in cv.education %}<div class="entry"><h3>{{ x.degree }}</h3><p class="when">{{ x.year }}</p><p class="org">{{ x.school }}</p></div>{% endfor %}
+  </div></section>
+
+  <section><h2>Awards</h2><div>
+    <ul class="dated">{% for x in cv.awards %}<li><span>{{ x[0] }}</span> {{ x[1] }}</li>{% endfor %}</ul>
+  </div></section>
+
+  <section><h2>Teaching</h2><div>
+  {% for x in cv.teaching %}<div class="entry"><h3>{{ x.course }}</h3><p class="when">{{ x.dates }}</p><p class="org">{{ x.role }}</p><p>{{ x.text }}</p></div>{% endfor %}
+  </div></section>
+
+  <section><h2>Talks and seminars</h2><div>
+    <ul class="dated">{% for t in site.data.talks %}{% if t.kind == "conference" or t.kind == "seminar" %}<li><span>{{ t.year }}</span> {{ t.title }}{% assign e = t.title | slice: -1, 1 %}{% if e != "?" %}.{% endif %} {{ t.event }}, {{ t.place }}.</li>{% endif %}{% endfor %}</ul>
+  </div></section>
+
+  <section><h2>Posters</h2><div>
+    <ul class="dated">{% for t in site.data.talks %}{% if t.kind == "poster" %}<li><span>{{ t.year }}</span> {{ t.title }}{% assign e = t.title | slice: -1, 1 %}{% if e != "?" %}.{% endif %} {{ t.event }}, {{ t.place }}.</li>{% endif %}{% endfor %}</ul>
+  </div></section>
+
+  <section><h2>All publications and preprints</h2><div>
+    <ol class="refs" reversed>
+    {% for p in pubs %}<li value="{{ total | minus: forloop.index0 }}">{% include ref.html p=p %}</li>
+    {% endfor %}</ol>
+  </div></section>
+</div>

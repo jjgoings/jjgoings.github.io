@@ -1,0 +1,45 @@
+name: Refresh
+
+on:
+  schedule:
+    - cron: "23 15 * * 1" # Mondays, 7:23 am in Seattle (8:23 in summer)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  OWNER: ${{ github.repository_owner }}
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 -c "import yaml" || sudo apt-get install -y python3-yaml
+
+      - name: Compare the publication list with the public record
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }} # optional; the check works without one
+        run: python3 scripts/refresh.py --write --summary "$RUNNER_TEMP/pr.md"
+
+      - name: Open a pull request if anything changed
+        run: scripts/propose.sh "$RUNNER_TEMP/pr.md"
+
+      # A public repository's schedules are switched off after 60 days without activity.
+      # This commit is the date the footer shows, and it keeps the schedule alive.
+      # Pushes made with this token don't start other workflows, so publish explicitly.
+      - name: Once a month, record the date and republish
+        run: |
+          if ! grep -q "^last_checked: $(date -u +%Y-%m)" _data/status.yml; then
+            sed -i "s/^last_checked:.*/last_checked: $(date -u +%F)/" _data/status.yml
+            git commit -qam "Publications checked $(date -u +%F)"
+            git push -q origin HEAD:main
+            gh workflow run site.yml --ref main
+          fi

@@ -1,0 +1,21 @@
+{%- assign me = site.data.profile -%}
+<div class="wrap about">
+  <img class="face" src="{{ '/assets/img/face.png' | relative_url }}" width="122" height="153" alt="Josh Goings, smiling, arms folded">
+  <h2>I’m Josh</h2>
+  {% for t in me.about %}<p>{{ t }}</p>{% endfor %}
+  <p>{{ me.contact }}</p>
+  <div class="row"><a class="btn" href="{{ me.links.linkedin }}">Message me</a> <a class="btn" href="{{ '/cv/' | relative_url }}">See my CV</a></div>
+  <p class="links"><a href="{{ me.links.scholar }}">Google Scholar</a> <a href="{{ me.links.github }}">GitHub</a> <a href="{{ me.links.orcid }}">ORCID</a></p>
+  {% for f in me.featured %}
+  <section class="work">
+    <h2>{{ f.title }}</h2>
+    <p>{{ f.text }}{% if f.walk %} <span class="needs-3d">You can <a href="{{ '/' | relative_url }}#field" data-open="field">walk around inside one</a>.</span>{% endif %}</p>
+    <ul>{% for x in f.papers %}{% include find.html doi=x.doi %}<li><a href="{% if p.kind == 'preprint' %}https://arxiv.org/abs/{{ p.arxiv }}{% else %}https://doi.org/{{ p.doi }}{% endif %}">{{ x.short }}</a><p>{{ x.line }}</p></li>{% endfor %}</ul>
+  </section>
+  {% endfor %}
+  <section class="work software">
+    <h2>Software</h2>
+    <p>I’ve contributed code to {% for x in me.software.contributed %}{% if forloop.last %}and {% endif %}<a href="{{ x.url }}">{{ x.name }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}. My own projects are smaller:</p>
+    <ul>{% for x in me.software.own %}<li><a href="{{ x.url }}">{{ x.name }}</a><p>{{ x.text }}</p></li>{% endfor %}</ul>
+  </section>
+</div>

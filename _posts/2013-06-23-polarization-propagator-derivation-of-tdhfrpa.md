@@ -9,7 +9,7 @@ Following immediately where we left off last time, when $$ {A} $$ and $$ {B} $$ 
 $$   A = \sum\limits_{rs} A_{rs}a_r^{\dagger}a_s, \qquad B = \sum\limits_{rs} B_{rs}a^{\dagger}_ra_s \ \ \ \ \ (28) $$
 
 which allow us to define the general polarization [propagator](http://en.wikipedia.org/wiki/Propagator "Propagator"). If the elements did not conserve the number of electrons, we could use the same formalism to get the electron propagator, which can describe the attachment/detachment of electrons from a system, thus describing processes such as ionization. In general, it is sufficient to consider the typical elements $$ {A \rightarrow a_r^{\dagger}a_s} $$ and $$ {B \rightarrow a_t^{\dagger}a_u} $$. If [spin-orbitals](http://en.wikipedia.org/wiki/Atomic_orbital "Atomic orbital") of reference are $$ {\psi_i, \psi_j} $$,..., then a particle-hole basis includes only excitation and de-excitation operators $$ {a_a^{\dagger}a_i} $$ and $$ {a_i^{\dagger}a_a} $$, respectively. Thus the basis and its dual:  
-$$   \mathbf{n} = (\mathbf{e} \quad \mathbf{d}), \qquad \mathbf{n}^{\dagger} = (\mathbf{e} \quad \mathbf{d})^{\dagger} \ \ \ \ \  $$  
+$$   \mathbf{n} = (\mathbf{e} \quad \mathbf{d}), \qquad \mathbf{n}^{\dagger} = (\mathbf{e} \quad \mathbf{d})^{\dagger} $$  
 $$   e_{ia} = a_a^{\dagger}a_i = E_{ia}, \qquad d_{ai} = a_i^{\dagger}a_a = E_{ia}^{\dagger} \ \ \ \ \ (29) $$
 
 This gives, for our resolvent,  
@@ -26,11 +26,11 @@ $$   E^{\dagger}_{ia} E_{jb} = \langle \psi_0 \vert  [E^{\dagger}_{ia},E_{jb}]\v
 
 and
 
-$$   E^{\dagger}_{ia} \left[H,E_{jb}\right] = \langle \psi_0 \vert  [E^{\dagger}_{ia},[H,E_{jb}]]\vert  \psi_0 \rangle \ \ \ \ \  $$  
-$$   E^{\dagger}_{ia} \left[H,E_{jb}\right] = \langle \psi_0 \vert  E^{\dagger}_{ia} H E_{jb}\vert  \psi_0 \rangle - \langle \psi_0 \vert  E^{\dagger}_{ia}E_{jb} H\vert  \psi_0 \rangle - \langle \psi_0 \vert  H E_{jb} E^{\dagger}_{ia}\vert  \psi_0 \rangle + \langle \psi_0 \vert  E_{jb} H E^{\dagger}_{ia} \vert  \psi_0 \rangle \ \ \ \ \  $$  
-$$   E^{\dagger}_{ia} \left[H,E_{jb}\right] = \langle \psi^a_i \vert  H \vert  \psi_j^b \rangle - \delta_{ia}\delta_{jb}\langle \psi_0 \vert  H \vert  \psi_0 \rangle \ \ \ \ \  $$  
-$$   E^{\dagger}_{ia} \left[H,E_{jb}\right] = E_0\delta_{ij}\delta_{ab} + F_{ab}\delta_{ij} - F_{ij}\delta_{ab} + \langle aj \vert \vert  ib \rangle - \delta_{ia}\delta{jb}E_0 \ \ \ \ \  $$  
-$$   E^{\dagger}_{ia} \left[H,E_{jb}\right] = (\epsilon_a - \epsilon_i)\delta_{ia}\delta_{ab} + \langle aj \vert \vert  ib \rangle = \mathbf{A} \ \ \ \ \  $$  
+$$   E^{\dagger}_{ia} \left[H,E_{jb}\right] = \langle \psi_0 \vert  [E^{\dagger}_{ia},[H,E_{jb}]]\vert  \psi_0 \rangle $$  
+$$   E^{\dagger}_{ia} \left[H,E_{jb}\right] = \langle \psi_0 \vert  E^{\dagger}_{ia} H E_{jb}\vert  \psi_0 \rangle - \langle \psi_0 \vert  E^{\dagger}_{ia}E_{jb} H\vert  \psi_0 \rangle - \langle \psi_0 \vert  H E_{jb} E^{\dagger}_{ia}\vert  \psi_0 \rangle + \langle \psi_0 \vert  E_{jb} H E^{\dagger}_{ia} \vert  \psi_0 \rangle $$  
+$$   E^{\dagger}_{ia} \left[H,E_{jb}\right] = \langle \psi^a_i \vert  H \vert  \psi_j^b \rangle - \delta_{ia}\delta_{jb}\langle \psi_0 \vert  H \vert  \psi_0 \rangle $$  
+$$   E^{\dagger}_{ia} \left[H,E_{jb}\right] = E_0\delta_{ij}\delta_{ab} + F_{ab}\delta_{ij} - F_{ij}\delta_{ab} + \langle aj \vert \vert  ib \rangle - \delta_{ia}\delta{jb}E_0 $$  
+$$   E^{\dagger}_{ia} \left[H,E_{jb}\right] = (\epsilon_a - \epsilon_i)\delta_{ia}\delta_{ab} + \langle aj \vert \vert  ib \rangle = \mathbf{A} $$  
 Which is precisely the same elements as we have derived earlier for TDHF. Completing the rest, we have:  
 $$   R(\omega) = M(\omega)^{-1} = \begin{bmatrix} \mathbf{A} & \mathbf{B} \\ \mathbf{B}^* & \mathbf{A}^* \\ \end{bmatrix} - \hbar\omega \begin{bmatrix} \mathbf{1} & \mathbf{0} \\ \mathbf{0} & \mathbf{-1} \\ \end{bmatrix} \ \ \ \ \ (34) $$
 

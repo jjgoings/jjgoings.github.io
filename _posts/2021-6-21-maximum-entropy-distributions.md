@@ -133,7 +133,7 @@ and $$\theta$$ is given by $$h \tan \theta = x - x_0$$, where $$h$$ and $$x_0$$
 are arbitrary parameters.
 
 <p align="center" width="100%">
-    <img width="33%" src="{{ site.baseurl }}/assets/angles.png"> 
+    <img width="33%" src="{{ site.baseurl }}/assets/angles.png" alt="A lamp at height h above the point x0 on a line. A ray leaves it at an angle θk and lands on the line at xk, so h tan θ = x − x0"> 
 </p>
 *Relationship between $$\theta$$ and $$x$$. Here we want to consider the
 case where we don't know anything about the underlying probability

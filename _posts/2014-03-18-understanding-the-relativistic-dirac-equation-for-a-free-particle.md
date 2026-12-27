@@ -3,7 +3,7 @@ layout: post
 title: Understanding the Relativistic Dirac Equation for a Free Particle 
 ---
 
-[![Dirac]({{ site.baseurl }}/assets/dirac_4.jpg?w=203)](http://joshuagoings.files.wordpress.com/2014/03/dirac_4.jpg)
+[![Dirac]({{ site.baseurl }}/assets/dirac_4.jpg?w=203){: width="203" height="300"}](http://joshuagoings.files.wordpress.com/2014/03/dirac_4.jpg)
 
 
 According to Einstein's special theory of relativity, the relation between energy ($$ {E} $$) and momentum ($$ {\mathbf{p}} $$) is given by the expression  

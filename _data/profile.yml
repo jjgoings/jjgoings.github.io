@@ -1,0 +1,116 @@
+# The facts that change when your job does. Every page reads them from here.
+# Nothing public reports these reliably, so the refresh job can't update them.
+
+name: Joshua Goings
+role: Staff Scientist
+org: IonQ
+org_url: https://ionq.com/
+since: 2022
+
+headline: I’m trying to get useful chemistry out of quantum computers.
+
+description: >-
+  Joshua Goings is a quantum chemist and Staff Scientist at IonQ working on quantum
+  algorithms for simulating molecules. Papers, code, and notes on electronic structure theory.
+
+links:
+  linkedin: https://www.linkedin.com/in/joshuagoings
+  github: https://github.com/jjgoings
+  scholar: https://scholar.google.com/citations?user=AY65Y0EAAAAJ
+  orcid: https://orcid.org/0000-0002-2817-1966
+
+# What the About page says I work on. Papers are picked here by DOI, and the line under each is written by
+# hand; everything else about a paper comes from publications.yml.
+featured:
+  - topic: quantum
+    title: Quantum algorithms for chemistry
+    walk: true # there's a place in the building about this one
+    text: >-
+      Most of my time goes into a hybrid method called QC-AFQMC. A quantum computer prepares
+      a good first guess for how a molecule’s electrons are arranged, and a classical Monte Carlo
+      calculation takes it from there. I’ve been trying to get more than energies out of it
+      (forces, for example), and to make the classical half cheap enough to be practical.
+    papers:
+      - doi: 10.1021/acs.jctc.5c01351
+        short: Nuclear forces from QC-AFQMC
+        line: One set of quantum measurements covers every nudge of the atoms, which is what keeps forces affordable.
+      - doi: 10.1103/n1tf-8kr7
+        short: A nickel-catalyzed reaction barrier on a trapped-ion computer
+        line: Run on 24 qubits of IonQ Forte. The hardware landed within 10 kcal/mol of the classical reference (an ideal simulator gets within 4), so there is still work to do.
+      - doi: 10.1073/pnas.2203533119
+        short: What it would take to simulate cytochrome P450
+        line: Runtime estimates for a leading classical method and a future quantum computer, side by side, to find where one overtakes the other.
+
+  - topic: ml
+    title: Machine learning for electronic structure
+    text: >-
+      I mostly use machine learning to figure out which parts of a hard problem actually matter,
+      so the expensive physics only has to be spent there.
+    papers:
+      - doi: 10.1021/acs.jctc.1c00010
+        short: Reinforcement learning configuration interaction
+        line: An agent learns which determinants to keep as it goes, and gets close to the exact answer from a much smaller wave function.
+      - doi: 10.48550/arXiv.2611.08129
+        short: Neural quantum states trained on quantum measurements
+        line: A transformer learns from the quantum data once, then stands in for it. For a nickel reaction we estimate that cuts the classical cost by about 99% compared with our earlier approach.
+
+  - topic: electrons
+    title: Electrons in motion
+    text: >-
+      My PhD was about simulating electrons as they move, rather than one stationary state at a
+      time.
+    papers:
+      - doi: 10.1002/wcms.1341
+        short: Real-time electronic structure theory, a review
+        line: The history, the math, and what the methods are good for.
+      - doi: 10.1063/1.4962422
+        short: Real-time dynamics with relativity included
+        line: Works for heavy elements, where spin-orbit coupling lets normally forbidden transitions through.
+
+  - topic: protons
+    title: Light and protons in proteins
+    text: >-
+      As a postdoc I simulated how proteins sense blue light, and how electrons and protons
+      move together when they do.
+    papers:
+      - doi: 10.1073/pnas.2016719117
+        short: What blue light does to a photoreceptor
+        line: A single glutamine ends up in an unusual form, and simulating that form reproduces the measured spectra.
+      - doi: 10.1021/acscentsci.0c00756
+        short: Proton wires take turns
+        line: Two protons that seem to move in one step typically go hundreds of femtoseconds apart.
+
+software:
+  contributed:
+    - {name: Gaussian 16, url: "https://gaussian.com/citation/", text: I’m a listed author}
+    - {name: Q-Chem, url: "https://www.q-chem.com/"}
+    - {name: Chronus Quantum, url: "https://doi.org/10.1002/wcms.1436", text: "here’s the paper, from 2020"}
+  own:
+    - name: McMurchie-Davidson
+      url: https://github.com/jjgoings/McMurchie-Davidson
+      text: Integrals, Hartree-Fock, and real-time dynamics in Python, written to be read.
+      cv: Integrals, Hartree-Fock, and real-time dynamics in readable Python.
+    - name: rlci
+      url: https://github.com/jjgoings/rlci
+      text: Reinforcement learning for finding the few rows of a huge matrix that matter.
+    - name: chem_interp
+      url: https://github.com/jjgoings/chem_interp
+      text: Interpretable machine learning for figuring out what a molecular dynamics run is telling you.
+      cv: Interpretable machine learning for molecular dynamics.
+    - name: pade
+      url: https://github.com/jjgoings/pade
+      text: Fourier transforms by Padé approximants, for sharp spectra from short signals.
+
+about:
+  - >-
+    I did my PhD at the University of Washington with Xiaosong Li, working on how electrons move when
+    relativity matters. After that came a postdoc with Sharon Hammes-Schiffer at Yale (proteins, light,
+    and a lot of protons), then a year back at UW, part of it as a data science fellow. In 2021 I was a
+    visiting researcher at Google Quantum AI, trying to figure out what a fault-tolerant quantum computer
+    would actually be good for in chemistry. I’ve been at IonQ since 2022.
+  - >-
+    I’ve been writing Python for well over a decade, and I like explaining things (the
+    <a href="/archive/">archive</a> has the notes I kept while teaching myself this stuff). I’m also a proud father of two young daughters who remind me every day
+    of the excitement and joy of exploring and learning about the world.
+
+contact: If you work on this kind of thing (or want to), I’d like to hear from you.

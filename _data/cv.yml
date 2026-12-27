@@ -1,0 +1,58 @@
+experience:
+  - role: Staff Scientist
+    org: IonQ
+    dates: October 2023 to present
+    text: Develops algorithms and applications for trapped-ion quantum computers, mainly quantum-classical auxiliary-field quantum Monte Carlo (QC-AFQMC) for molecular energies, forces, and reaction barriers.
+  - role: Senior Applications Engineer
+    org: IonQ
+    dates: February 2022 to October 2023
+  - role: Visiting Research Scientist
+    org: Google Quantum AI
+    dates: July 2021 to February 2022
+    text: Evaluated the scope, cost, and scale of fault-tolerant quantum algorithms for industrial R&D, including a classical and quantum resource comparison for cytochrome P450.
+  - role: Data Science Postdoctoral Research Fellow
+    org: eScience Institute, University of Washington
+    dates: March 2021 to July 2021
+  - role: Postdoctoral Research Associate
+    org: University of Washington
+    dates: July 2020 to July 2021
+    with: Xiaosong Li
+    text: Reinforcement learning for configuration interaction and potential energy surfaces.
+  - role: Postdoctoral Research Associate
+    org: Yale University
+    dates: August 2017 to June 2020
+    with: Sharon Hammes-Schiffer
+    note: The lab moved from the University of Illinois at Urbana-Champaign in January 2018.
+    text: Excited-state dynamics of photoreceptor proteins, and proton-coupled electron transfer in bioinspired proton wires.
+  - role: Graduate Research Assistant, NSF Graduate Research Fellow
+    org: University of Washington
+    dates: July 2012 to June 2017
+    with: Xiaosong Li
+    text: Real-time and relativistic electronic structure theory for the spectroscopy of noncollinear and chiral molecules.
+
+education:
+  - degree: Ph.D., Theoretical Chemistry
+    school: University of Washington
+    year: 2017
+  - degree: B.S., Chemistry and Biochemistry
+    school: Seattle Pacific University
+    year: 2012
+
+awards:
+  - [2021, University of Washington Data Science Postdoctoral Fellow]
+  - [2016, Chemical Computing Group (CCG) Excellence Award]
+  - [2014, National Science Foundation Graduate Research Fellow]
+  - [2014, Bernard and Claudine Nist Endowed Fellowship in Chemistry]
+  - [2014, "Peter Salamon Award, Telluride Science Research Center"]
+  - [2012, Natt-Lingafelter Graduate Fellowship Award]
+  - [2011, David T. and Christina L. Wong Scholarship in Chemistry]
+
+teaching:
+  - course: "CHEM 465/565: Computational Chemistry"
+    role: Lecturer, University of Washington
+    dates: Winter 2021
+    text: Redesigned the course for asynchronous online learning, led a team of TAs, and guided students through their own research projects on the university’s computing cluster.
+  - course: "CHEM 426/526: Computational Chemistry and Biochemistry"
+    role: Teaching Assistant, Yale University
+    dates: Spring 2019
+    text: Designed the course for graduate and undergraduate students, ran computational demos at the end of each lecture, and got students working on Yale’s computing cluster.
