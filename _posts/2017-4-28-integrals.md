@@ -195,7 +195,11 @@ the relevant data for the basis function, including exponents,
 normalization, etc. A `BasisFunction` class looks like
 
 {% highlight python %}
-from scipy.special import factorial2 as fact2
+from scipy.special import factorial2
+
+def fact2(n):
+    # newer SciPy returns 0 for (-1)!!, but the normalization needs (-1)!! = 1
+    return factorial2(n) if n > 0 else 1.0
 
 class BasisFunction(object):
     ''' A class that contains all our basis function data
