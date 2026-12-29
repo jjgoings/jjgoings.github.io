@@ -125,7 +125,6 @@
 /assets/qds.jpeg
 /assets/qr-tdhf.pdf
 /assets/qubit_order.png
-/assets/rainier.jpg
 /assets/real-time-electronic-structure.pdf
 /assets/responsefunction.pdf
 /assets/scf/enuc.dat
